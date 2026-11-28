@@ -23,7 +23,7 @@ state={
 	provinces={
 		656 6675 9630 11598 11615
 	}
-	manpower=641650
+	manpower=533349
 	buildings_max_level_factor=1.000
 	state_category=town
 	local_supplies=0.000

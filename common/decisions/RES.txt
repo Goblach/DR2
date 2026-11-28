@@ -39,8 +39,7 @@ RES_risorgimento = {
 
 		available = {
 			controls_state = 160
-			controls_state = 736
-			controls_state = 852
+			controls_state = 850
 		}
 		
 		fire_only_once = yes
@@ -56,7 +55,7 @@ RES_risorgimento = {
 		}
 		remove_effect = {
             add_state_core = 160
-			add_state_core = 736
+			add_state_core = 850
 			add_state_core = 852        			
 		}	
 	}

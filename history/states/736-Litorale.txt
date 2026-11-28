@@ -8,7 +8,8 @@ state = {
 		victory_points = {
 			6626 3
 		}
-		owner = VNR
+		owner = AUS
+		add_core_of = AUS
 		add_core_of = VNR
 		add_core_of = YUG
 		add_core_of = HRV
@@ -27,7 +28,7 @@ state = {
 	provinces = {
 		599 6626 11595 
 	}
-	manpower = 1038159 # was 1063159 before Istria was merged with Fiume (~25k pop added to new Istria state (Fiume + Pola)
+	manpower = 469869 # was 1063159 before Istria was merged with Fiume (~25k pop added to new Istria state (Fiume + Pola)
 	buildings_max_level_factor = 1.000
 
 	local_supplies = 0.0 
