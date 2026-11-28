@@ -170,4 +170,159 @@ NII_risorgimento = {
 			remove_ideas = { italy_disunited }
 		}	
 	}
+	NII_sev_vost_Spain = { 
+	
+		cost = 50
+
+		available = {
+			controls_state = 165
+			controls_state = 167
+			controls_state = 794
+			controls_state = 166
+			controls_state = 176
+			controls_state = 792
+			controls_state = 172
+		}
+		
+		fire_only_once = yes
+		
+		days_remove = 70
+		ai_will_do = {
+        factor = 100
+		}
+		modifier = {
+		    stability_weekly = -0.005
+            political_power_gain = -0.015	
+            consumer_goods_factor = 0.05      			
+		}
+		remove_effect = {
+            add_state_core = 165
+			add_state_core = 167
+			add_state_core = 794
+			add_state_core = 166
+			add_state_core = 176
+			add_state_core = 792
+			add_state_core = 172     			
+		}	
+	}
+	NII_sev_zapad_Spain = { 
+	
+		cost = 50
+
+		available = {
+			controls_state = 171
+			controls_state = 790
+			controls_state = 174
+			controls_state = 791
+			controls_state = 180
+		}
+		
+		fire_only_once = yes
+		
+		days_remove = 70
+		ai_will_do = {
+        factor = 100
+		}
+		modifier = {
+		    stability_weekly = -0.005
+            political_power_gain = -0.015	
+            consumer_goods_factor = 0.05      			
+		}
+		remove_effect = {
+            add_state_core = 171
+			add_state_core = 790
+			add_state_core = 174
+			add_state_core = 791
+			add_state_core = 180     			
+		}	
+	}
+	NII_centr_Spain = { 
+	
+		cost = 50
+
+		available = {
+			controls_state = 788
+			controls_state = 41
+			controls_state = 793
+			controls_state = 170
+		}
+		
+		fire_only_once = yes
+		
+		days_remove = 70
+		ai_will_do = {
+        factor = 100
+		}
+		modifier = {
+		    stability_weekly = -0.005
+            political_power_gain = -0.015	
+            consumer_goods_factor = 0.05      			
+		}
+		remove_effect = {
+            add_state_core = 788
+			add_state_core = 41
+			add_state_core = 793
+			add_state_core = 170     			
+		}	
+	}
+	NII_ug_Spain = { 
+	
+		cost = 50
+
+		available = {
+			controls_state = 168
+			controls_state = 173
+			controls_state = 789
+			controls_state = 169
+			controls_state = 118
+		}
+		
+		fire_only_once = yes
+		
+		days_remove = 70
+		ai_will_do = {
+        factor = 100
+		}
+		modifier = {
+		    stability_weekly = -0.005
+            political_power_gain = -0.015	
+            consumer_goods_factor = 0.05      			
+		}
+		remove_effect = {
+            add_state_core = 168
+			add_state_core = 173
+			add_state_core = 789
+			add_state_core = 169
+			add_state_core = 118     			
+		}	
+	}
+	NII_Portugal = { 
+	
+		cost = 50
+
+		available = {
+			controls_state = 181
+			controls_state = 112
+			controls_state = 795
+			controls_state = 179
+		}
+		
+		fire_only_once = yes
+		
+		days_remove = 70
+		ai_will_do = {
+        factor = 100
+		}
+		modifier = {
+		    stability_weekly = -0.005
+            political_power_gain = -0.015	
+            consumer_goods_factor = 0.05      			
+		}
+		remove_effect = {
+            add_state_core = 181
+			add_state_core = 112
+			add_state_core = 795
+			add_state_core = 179    			
+		}	
+	}
 }
