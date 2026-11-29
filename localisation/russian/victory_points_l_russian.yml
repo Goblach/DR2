@@ -1386,7 +1386,9 @@
  VICTORY_POINTS_1823:0 "Каменское"
  VICTORY_POINTS_12559:0 "Николаевск-на-Амуре"
  VICTORY_POINTS_12263:0 "Комсомольск-на-Амуре"
+ POK_VICTORY_POINTS_12263:0 "Атлантск-на-Амуре"
  VICTORY_POINTS_9604:0 "Советская Гавань"
+ POK_VICTORY_POINTS_9604:0 "Антисоветская Гавань"
 
 # === [LocEditor:OrphanedKeys] Keys that do not exist in English ===
  VICTORY_POINTS_6683:0 "Базель"
