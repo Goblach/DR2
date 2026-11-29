@@ -248,7 +248,10 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
-			is_power_balance_in_range = { id = PBG_karma_balance range > 50 }
+			power_balance_value = {
+						id = PBG_karma_balance
+						value > 0.6
+					}
 		}
 		
 		remove_effect = {
@@ -274,7 +277,6 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
-			is_power_balance_in_range = { id = PBG_karma_balance range > 50 }
 			has_completed_focus = PBG_russian_svazy
 			NOT = { country_exists = GAL }
 		}
@@ -302,7 +304,10 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
-			is_power_balance_in_range = { id = PBG_karma_balance range < 50 }
+			power_balance_value = {
+						id = PBG_karma_balance
+						value < -0.6
+					}
 			has_completed_focus = PBG_i_become_death
 		}
 		
@@ -329,7 +334,14 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
-			is_power_balance_in_range = { id = PBG_karma_balance range > 50 }
+			power_balance_value = {
+						id = PBG_karma_balance
+						value > -0.2
+					}
+					power_balance_value = {
+						id = PBG_karma_balance
+						value < 0.2
+					}
 			has_completed_focus = PBG_VEDRO_project
 		}
 	
@@ -357,6 +369,11 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
+			KOF = { has_country_leader = {
+							ruling_only = yes
+							character = KOF_Alina_Gingertail
+							}
+					}
 			has_completed_focus = PBG_Ira
 			is_ally_with = KOF
 		}
