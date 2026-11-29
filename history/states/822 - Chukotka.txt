@@ -9,9 +9,10 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
-			  13063 = {
-			naval_base = 3
-		}
+			industrial_complex = 1
+			13063 = {
+			    naval_base = 3
+		    }
 		}
 		add_core_of = KOL
         add_claim_by = DOT        
@@ -20,9 +21,9 @@ state = {
 	provinces = {
 		4744 5264 13062 13063 
 	}
-	manpower = 49663
+	manpower = 156860
 	buildings_max_level_factor = 1
-	state_category = "pastoral"
+	state_category = "rural"
 
 	local_supplies = 0.0 
 }

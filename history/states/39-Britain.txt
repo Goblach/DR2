@@ -10,12 +10,13 @@ state={
 		victory_points = {
 			11598 1 
 		}
-		owner = AUS
+		owner = VNR
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
 
 		}
+		add_core_of = VNR
 		add_core_of = AUS
 
 	}

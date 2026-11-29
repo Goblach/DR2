@@ -1383,9 +1383,10 @@
  VICTORY_POINTS_6226:0 "Колонтайск"
  VICTORY_POINTS_12592:0 "Угольное"
  VICTORY_POINTS_9224:0 "Эконда"
-
-
- 
+ VICTORY_POINTS_1823:0 "Каменское"
+ VICTORY_POINTS_12559:0 "Николаевск-на-Амуре"
+ VICTORY_POINTS_12263:0 "Комсомольск-на-Амуре"
+ VICTORY_POINTS_9604:0 "Советская Гавань"
 
 # === [LocEditor:OrphanedKeys] Keys that do not exist in English ===
  VICTORY_POINTS_6683:0 "Базель"

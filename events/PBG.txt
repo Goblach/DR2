@@ -417,7 +417,7 @@ set_politics = {
                 ideology = fascism
                 popularity = 0.15
             }
-			hidden_effect = { set_country_flag = socdem }
+			hidden_effect = { set_country_flag = PBG_socdem }
 	}
 option = {
 		name = PBG.10.b
@@ -437,7 +437,7 @@ set_politics = {
 					set_nationality = PBG
 				}
 			} 
-			hidden_effect = { set_country_flag = labor }
+			hidden_effect = { set_country_flag = PBG_labor }
 	}
 	
 }
