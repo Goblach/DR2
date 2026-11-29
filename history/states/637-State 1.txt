@@ -8,9 +8,14 @@ state = {
 		victory_points = {
 			7878 5
 		}
+		victory_points = {
+			1823 1
+		}
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
+			industrial_complex = 1
+			dockyard = 1
 			12207 = {
 				naval_base = 1
 			}
@@ -26,7 +31,7 @@ state = {
 	}
 	manpower = 488310
 	buildings_max_level_factor = 1
-	state_category = "pastoral"
+	state_category = "town"
 
 	local_supplies = 0.0 
 }

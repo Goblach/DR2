@@ -11,8 +11,14 @@ state = {
 
 	history={
 		owner = YWO
+		victory_points = {
+			12559 2 
+		}
 		buildings = {
 			infrastructure = 2
+			12559 = {
+			    naval_base = 2
+		    }
 		}
 		add_core_of = YWO
 		add_claim_by = DOT
