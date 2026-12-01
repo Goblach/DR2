@@ -1138,7 +1138,7 @@ add_country_leader_trait = sigma
 							has_country_flag = PBG_love
 			}
 			completion_reward = {
-
+add_country_leader_trait = alpha_male
 }
 
 	}

@@ -9,7 +9,7 @@ country_event = {
     trigger = {
 		tag = BRS
 		OR = {
-							PBG = {
+						PBG = {
 							has_war = no
 							controls_state = 120
 							controls_state = 122
@@ -17,6 +17,56 @@ country_event = {
 							controls_state = 126
 							controls_state = 132
 							NOT = {
+							country_exists = UBR
+							country_exists = UKE
+						}
+							}
+							UBR = {
+							has_war = no
+							controls_state = 120
+							controls_state = 122
+							controls_state = 123
+							controls_state = 126
+							controls_state = 132
+							NOT = {
+							country_exists = PBG
+							country_exists = UKE
+						}
+							}
+						UKE = {
+							has_war = no
+							controls_state = 120
+							controls_state = 122
+							controls_state = 123
+							controls_state = 126
+							controls_state = 132
+							NOT = {
+							country_exists = PBG
+							country_exists = UBR
+						}
+							}
+						FSK = {
+							has_war = no
+							controls_state = 120
+							controls_state = 122
+							controls_state = 123
+							controls_state = 126
+							controls_state = 132
+							NOT = {
+							country_exists = PBG
+							country_exists = UBR
+							country_exists = UKE
+						}
+							}
+						KOF = {
+							has_war = no
+							controls_state = 120
+							controls_state = 122
+							controls_state = 123
+							controls_state = 126
+							controls_state = 132
+							NOT = {
+							country_exists = PBG
 							country_exists = UBR
 							country_exists = UKE
 						}
@@ -32,12 +82,73 @@ country_event = {
         ai_will_do = {
 			base = 1
 		}
+		if = {
+		limit = { country_exists = PBG }
 		PBG = {
 		country_event = { id = BRS.2 days = 20 random_hours = 8 }
 		add_popularity = {
                 ideology = memoism
                 popularity = 0.01
             }
+		}
+		}
+		else_if = {
+		limit = { country_exists = UBR }
+		UBR = {
+		country_event = { id = BRS.2 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.01
+            }
+		}
+		}
+		else_if = {
+		limit = { country_exists = UKE }
+		UKE = {
+		country_event = { id = BRS.2 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.01
+            }
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = FSK
+ FSK = {                     
+         controls_state = 120
+	        controls_state = 122
+		      controls_state = 123
+			   controls_state = 126
+				controls_state = 132
+		}
+		}
+		FSK = {
+		country_event = { id = BRS.2 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.01
+            }
+		}
+		}
+		else_if = {
+		limit = {
+		country_exists = KOF
+  KOF = {                     
+         controls_state = 120
+	        controls_state = 122
+		      controls_state = 123
+			   controls_state = 126
+				controls_state = 132
+		}	
+				 }
+		KOF = {
+		country_event = { id = BRS.2 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.01
+            }
+		}
 		}
 		set_portraits = {
 			character = BRS_Livsi
@@ -60,6 +171,8 @@ country_event = {
         ai_will_do = {
 			base = 1
 		}
+		if = {
+		limit = { country_exists = PBG }
 		PBG = {
 		country_event = { id = BRS.3 days = 20 random_hours = 8 }
 		add_popularity = {
@@ -68,6 +181,71 @@ country_event = {
             }
 			add_manpower = -30
 			add_political_power = -50
+		}
+		}
+		else_if = {
+		limit = { country_exists = UBR }
+		UBR = {
+		country_event = { id = BRS.3 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.03
+            }
+			add_manpower = -30
+			add_political_power = -50
+		}
+		}
+		else_if = {
+		limit = { country_exists = UKE }
+		UKE = {
+		country_event = { id = BRS.3 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.03
+            }
+			add_manpower = -30
+			add_political_power = -50
+		}
+		}
+		else_if = {
+		limit = { country_exists = FSK 
+		FSK = {
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132
+			}
+		}
+		FSK = {
+		country_event = { id = BRS.3 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.03
+            }
+			add_manpower = -30
+			add_political_power = -50
+		}
+		}
+		else_if = {
+		limit = { country_exists = KOF
+		KOF = { 
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132
+			}
+		}
+		KOF = {
+		country_event = { id = BRS.3 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.03
+            }
+			add_manpower = -30
+			add_political_power = -50
+		}
 		}
 		BRS = {
 		set_portraits = {
@@ -90,6 +268,8 @@ country_event = {
         ai_will_do = {
 			base = 1
 		}
+		if = {
+		limit = { country_exists = PBG }
 		PBG = {
 		country_event = { id = BRS.4 days = 20 random_hours = 8 }
 		add_popularity = {
@@ -99,6 +279,77 @@ country_event = {
 			add_manpower = -130
 			add_political_power = -150
 			add_stability = -0.05
+		}
+		}
+		else_if = {
+		limit = { country_exists = UBR }
+		UBR = {
+		country_event = { id = BRS.4 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -130
+			add_political_power = -150
+			add_stability = -0.05
+		}
+		}
+		else_if = {
+		limit = { country_exists = UKE }
+		UKE = {
+		country_event = { id = BRS.4 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -130
+			add_political_power = -150
+			add_stability = -0.05
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = FSK
+		FSK = {
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132
+			}
+		}
+		FSK = {
+		country_event = { id = BRS.4 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -130
+			add_political_power = -150
+			add_stability = -0.05
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = KOF
+		KOF = { 
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132
+						}
+		}
+		KOF = {
+		country_event = { id = BRS.4 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -130
+			add_political_power = -150
+			add_stability = -0.05
+		}
 		}
 		BRS = {
 		set_portraits = {
@@ -123,6 +374,10 @@ country_event = {
         ai_will_do = {
 			base = 1
 		}
+		if = {
+		limit = { 
+		country_exists = PBG
+		}
 		PBG = {
 		country_event = { id = BRS.5 days = 20 random_hours = 8 }
 		add_popularity = {
@@ -132,6 +387,81 @@ country_event = {
 			add_manpower = -10000
 			add_political_power = -150
 			add_war_support = -0.05
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = UBR
+		}
+		UBR = {
+		country_event = { id = BRS.5 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -10000
+			add_political_power = -150
+			add_war_support = -0.05
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = UKE
+		}
+		UKE = {
+		country_event = { id = BRS.5 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -10000
+			add_political_power = -150
+			add_war_support = -0.05
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = FSK
+		FSK = {
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132 
+			}
+		}
+		FSK = {
+		country_event = { id = BRS.5 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -10000
+			add_political_power = -150
+			add_war_support = -0.05
+		}
+		}
+		else_if = {
+		limit = { 
+		country_exists = KOF
+		KOF = { 
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132 
+						}
+		}
+		KOF = {
+		country_event = { id = BRS.5 days = 20 random_hours = 8 }
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -10000
+			add_political_power = -150
+			add_war_support = -0.05
+		}
 		}
 		BRS = {
 		set_portraits = {
@@ -155,6 +485,10 @@ country_event = {
 	name = BRS.5.a
         ai_will_do = {
 			base = 1
+		}
+		if = {
+		limit = { 
+		country_exists = PBG
 		}
 		PBG = {
 		add_popularity = {
@@ -190,8 +524,8 @@ country_event = {
 	if = {
 		 limit = {
 		 AND = {
-			memoism > 0.1
-			memoism < 0.25
+			memoism > 0.05
+			memoism < 0.2
 			}
 		}
 		BRS = {
@@ -201,8 +535,8 @@ country_event = {
 	else_if = {
 		 limit = {
 			AND = {
-			memoism > 0.25
-			memoism < 0.4
+			memoism > 0.2
+			memoism < 0.3
 			}
 		}
 		BRS = {
@@ -212,8 +546,8 @@ country_event = {
 	else_if = {
 		 limit = {
 			AND = {
-			memoism > 0.4
-			memoism < 0.6
+			memoism > 0.3
+			memoism < 0.5
 			}
 		}
 		BRS = {
@@ -222,13 +556,372 @@ country_event = {
 		}
 	else_if = {
 		 limit = {
-			memoism > 0.6	
+			memoism > 0.5	
 		}
 		BRS = {
 		load_oob = BRS_SOS_3
 		}
 		}
 					}
+		}
+		else_if = {
+		limit = { 
+		country_exists = UBR
+		}
+		UBR = {
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -30000
+			add_political_power = -300
+			add_stability = -0.05
+			add_war_support = -0.05
+			}
+		BRS = {
+		set_portraits = {
+			character = BRS_Livsi
+			civilian = { large = "gfx/leaders/BRS/Livsi_5.dds" }
+		}
+		swap_ideas = {
+				remove_idea = BRS_zona_otchuzhdeniya
+				add_idea = BRS_zona_otchuzhdeniya_1
+			}
+		add_manpower = 30000
+			add_stability = 0.05
+			add_war_support = 0.05
+		transfer_state = 126
+		 declare_war_on = {
+		        target = UBR
+		        type = annex_everything
+		    }
+				
+		}
+		 
+		UBR = { 
+	if = {
+		 limit = {
+		 AND = {
+			memoism > 0.05
+			memoism < 0.2
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.2
+			memoism < 0.3
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_1
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.3
+			memoism < 0.5
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_2
+		}
+		}
+	else_if = {
+		 limit = {
+			memoism > 0.5	
+		}
+		BRS = {
+		load_oob = BRS_SOS_3
+		}
+		}
+					}
+		}
+		else_if = {
+		limit = { 
+		country_exists = UKE
+		}
+		UKE = {
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -30000
+			add_political_power = -300
+			add_stability = -0.05
+			add_war_support = -0.05
+			}
+		BRS = {
+		set_portraits = {
+			character = BRS_Livsi
+			civilian = { large = "gfx/leaders/BRS/Livsi_5.dds" }
+		}
+		swap_ideas = {
+				remove_idea = BRS_zona_otchuzhdeniya
+				add_idea = BRS_zona_otchuzhdeniya_1
+			}
+		add_manpower = 30000
+			add_stability = 0.05
+			add_war_support = 0.05
+		transfer_state = 126
+		 declare_war_on = {
+		        target = UKE
+		        type = annex_everything
+		    }
+				
+		}
+		 
+		UKE = { 
+	if = {
+		 limit = {
+		 AND = {
+			memoism > 0.05
+			memoism < 0.2
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.2
+			memoism < 0.3
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_1
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.3
+			memoism < 0.5
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_2
+		}
+		}
+	else_if = {
+		 limit = {
+			memoism > 0.5	
+		}
+		BRS = {
+		load_oob = BRS_SOS_3
+		}
+		}
+					}
+		}
+		else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.2
+			memoism < 0.3
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_1
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.3
+			memoism < 0.5
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_2
+		}
+		}
+	else_if = {
+		 limit = {
+			memoism > 0.5	
+		}
+		BRS = {
+		load_oob = BRS_SOS_3
+		}
+		}
+					}
+		}
+		else_if = {
+		limit = { 
+		country_exists = FSK
+		FSK = {
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132
+		}
+		}
+		FSK = {
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -30000
+			add_political_power = -300
+			add_stability = -0.05
+			add_war_support = -0.05
+			}
+		BRS = {
+		set_portraits = {
+			character = BRS_Livsi
+			civilian = { large = "gfx/leaders/BRS/Livsi_5.dds" }
+		}
+		swap_ideas = {
+				remove_idea = BRS_zona_otchuzhdeniya
+				add_idea = BRS_zona_otchuzhdeniya_1
+			}
+		add_manpower = 30000
+			add_stability = 0.05
+			add_war_support = 0.05
+		transfer_state = 126
+		 declare_war_on = {
+		        target = FSK
+		        type = annex_everything
+		    }
+				
+		}
+		 
+		FSK = { 
+	if = {
+		 limit = {
+		 AND = {
+			memoism > 0.05
+			memoism < 0.2
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.2
+			memoism < 0.3
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_1
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.3
+			memoism < 0.5
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_2
+		}
+		}
+	else_if = {
+		 limit = {
+			memoism > 0.5	
+		}
+		BRS = {
+		load_oob = BRS_SOS_3
+		}
+		}
+					}
+		}
+		else_if = {
+		limit = { 
+		country_exists = KOF
+		KOF = {
+		controls_state = 120
+			controls_state = 122
+				controls_state = 123
+					controls_state = 126
+						controls_state = 132
+		}
+		}
+		KOF = {
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+			add_manpower = -30000
+			add_political_power = -300
+			add_stability = -0.05
+			add_war_support = -0.05
+			}
+		BRS = {
+		set_portraits = {
+			character = BRS_Livsi
+			civilian = { large = "gfx/leaders/BRS/Livsi_5.dds" }
+		}
+		swap_ideas = {
+				remove_idea = BRS_zona_otchuzhdeniya
+				add_idea = BRS_zona_otchuzhdeniya_1
+			}
+		add_manpower = 30000
+			add_stability = 0.05
+			add_war_support = 0.05
+		transfer_state = 126
+		 declare_war_on = {
+		        target = KOF
+		        type = annex_everything
+		    }
+				
+		}
+		 
+		KOF = { 
+	if = {
+		 limit = {
+		 AND = {
+			memoism > 0.05
+			memoism < 0.2
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.2
+			memoism < 0.3
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_1
+		}
+		}
+	else_if = {
+		 limit = {
+			AND = {
+			memoism > 0.3
+			memoism < 0.5
+			}
+		}
+		BRS = {
+		load_oob = BRS_SOS_2
+		}
+		}
+	else_if = {
+		 limit = {
+			memoism > 0.5	
+		}
+		BRS = {
+		load_oob = BRS_SOS_3
+		}
+		}
+					}
+		}
 	}
 }
  
