@@ -1,35 +1,47 @@
-capital = 47
+capital = 731
 
-oob = 123_1936
+oob = PGR_1936
 
 set_research_slots = 2
-set_stability = 0.4
-set_war_support = 0.2
+set_stability = 0.3
+set_war_support = 0.3
 set_technology = {
 	infantry_weapons = 1
+	infantry_weapons1 = 1
 	basic_train = 1
+	tech_support = 1
 }
 
+recruit_character = PGR_chicken
+recruit_character = PGR_klava
+recruit_character = PGR_ludojop
+recruit_character = PGR_kupec
+recruit_character = PGR_eliot
+
 add_ideas = {
+	PGR_seo_gyros
+	PGR_trash_streams
 }
 
 set_popularities = {
 	neutrality = 100
 }
+
 set_politics = {
 	ruling_party = neutrality
 	elections_allowed = no	
 }
 
-set_convoys = 40
+set_convoys = 45
 
 create_country_leader = {
-	name = "Страпокл"
+	name = "Влад «Страпокл» Савельев"
 	desc = "POLITICS_THORVALD_STAUNING_DESC"
 	picture = "Partokl.dds"
 	expire = "1999.1.1"
-	ideology = centrism
+	ideology = despotism
 	traits = { 
-		#
+		hedonist
 	}
 }
+

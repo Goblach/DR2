@@ -1,0 +1,870 @@
+focus_tree = {
+    ####Политический путь Страпокла###
+    id = PGR_focus
+    country = {
+        factor = 0
+        modifier = {
+            add = 10
+            tag = PGR
+        }
+    }
+    focus = {
+        id = PGR_sav1
+        icon = GFX_focus_PGR_sav1
+        x = 12
+        y = 0
+        cost = 1
+        completion_reward = {  
+            country_event = { id = PGR_events.1 }
+        }
+    }
+    focus = {
+        id = PGR_sav2
+        icon = GFX_goal_generic_political_pressure
+        prerequisite = { focus = PGR_sav1 }
+        x = 13
+        y = 1
+        cost = 5
+        completion_reward = {
+            swap_ideas = {
+            remove_idea = PGR_seo_gyros
+            add_idea = PGR_seo_gyros_improved1
+            }
+        }
+    }
+    focus = {
+        id = PGR_sav3
+        icon = GFX_focus_PGR_sav3
+        prerequisite = { focus = PGR_sav2 }
+        x = 13
+        y = 2
+        cost = 4
+        completion_reward = {
+            add_political_power = -50
+        }
+    }
+    focus = {
+        id = PGR_wife1
+        icon = GFX_focus_generic_home_defense
+        prerequisite = { focus = PGR_sav1 }
+        x = 11
+        y = 1
+        cost = 10
+        completion_reward = {
+            add_to_variable = { PGR_focuses_done = 1 }
+            if = {
+                limit = {
+                    check_variable = { PGR_focuses_done = 2 }
+                }
+                country_event = { id = PGR_events.koka }
+            }
+            add_war_support = 0.05
+        }
+    }
+    focus = {
+        id = PGR_wife2
+        icon = GFX_focus_generic_royal_wedding
+        available = {
+            has_completed_focus = PGR_sav8
+        }
+        prerequisite = { focus = PGR_wife1 }
+        x = 11
+        y = 2
+        cost = 5
+        completion_reward = {
+            add_war_support = 0.05
+            add_stability = 0.05
+        }
+    }
+    focus = {
+        id = PGR_sav4
+        icon = GFX_focus_AST_squander_bug
+        prerequisite = { focus = PGR_sav3 }
+        x = 13
+        y = 3
+        cost = 5
+        completion_reward = {
+            add_political_power = 30
+        }
+    }
+    focus = {
+        id = PGR_kitch1
+        icon = GFX_focus_smiling_buddha
+        prerequisite = { focus = PGR_sav4 }
+        x = 14
+        y = 4
+        cost = 4
+        available = {
+            always = yes
+        } 
+        bypass = {
+        }  
+        completion_reward = {
+            add_tech_bonus = {
+                name = REFINERY_SPEED_BONUS
+                bonus = 0.3
+                uses = 1
+                category = industrial
+                technology = improved_oil_processing
+                technology = advanced_oil_processing
+                technology = modern_oil_processing
+            }
+            country_event = { id = PGR_events.2 }
+        }
+    }
+    focus = {
+        id = PGR_kitch2
+        icon = GFX_goal_generic_consumer_goods
+        prerequisite = { focus = PGR_kitch1 }
+        x = 14
+        y = 5
+        cost = 10
+        completion_reward = {
+            country_event = { id = PGR_events.3 }
+            add_political_power = 25
+        }
+    }
+    focus = {
+        id = PGR_sav5
+        icon = GFX_focus_PGR_sav5
+        prerequisite = { focus = PGR_sav4 }
+        x = 12
+        y = 4
+        cost = 2
+        completion_reward = {
+            add_stability = 0.1
+            add_political_power = 10
+        }
+    }
+    focus = {
+        id = PGR_sav6
+        icon = GFX_focus_SOV_military_purge
+        prerequisite = { focus = PGR_sav5 }
+        x = 12
+        y = 5
+        cost = 2
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = PGR_seo_gyros_improved1
+                add_idea = PGR_seo_gyros_improved2
+            }
+        }
+    }
+    focus = {
+        id = PGR_sav7
+        icon = GFX_focus_usa_focus_on_europe
+        prerequisite = { focus = PGR_sav6 }
+        prerequisite = { focus = PGR_kitch2 }
+        x = 13
+        y = 6
+        cost = 6
+        completion_reward = {
+            add_political_power = 100
+            swap_ideas = {
+            remove_idea = PGR_seo_gyros_improved2
+            add_idea = PGR_seo_gyros_improved3
+            }
+        }
+    }
+    focus = {
+        id = PGR_good1
+        icon = GFX_goal_generic_national_unity
+        prerequisite = { focus = PGR_sav7 }
+        x = 11
+        y = 7
+        cost = 3
+        completion_reward = {
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = PGR_good2
+        icon = GFX_focus_generic_concessions
+        prerequisite = { focus = PGR_sav7 }
+        x = 13
+        y = 7
+        cost = 10
+		completion_reward = {
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = PGR_good3
+        icon = GFX_focus_PGR_boevie_pidarasdi
+        prerequisite = { focus = PGR_sav7 }
+        x = 15
+        y = 7
+        cost = 3
+        completion_reward = {
+            add_ideas = { 
+                PGR_boevie_pidarasdi
+            }
+        }
+    }
+    focus = {
+        id = PGR_sav8
+        icon = GFX_focus_PGR_madness_improved
+        prerequisite = { focus = PGR_good1 }
+        prerequisite = { focus = PGR_good2 }
+        prerequisite = { focus = PGR_good3 }
+        x = 13
+        y = 8
+        cost = 5
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = PGR_trash_streams
+                add_idea = PGR_trash_streams_improved
+            }
+            add_to_variable = { PGR_focuses_done = 1 }
+            if = {
+                limit = {
+                    check_variable = { PGR_focuses_done = 2 }
+                }
+                country_event = { id = PGR_events.koka }
+            }
+        }
+    }
+    focus = {
+        id = PGR_sav9
+        icon = GFX_focus_PGR_sav9
+        prerequisite = { focus = PGR_sav8 }
+        x = 13
+        y = 9
+        cost = 11
+        
+        completion_reward = {
+         remove_ideas = {
+                PGR_seo_gyros_improved3
+            }
+           country_event = { id = PGR_events.4 }
+        }
+    }
+    focus = {
+        id = PGR_sav10
+        icon = GFX_goal_tfv_can_forced_quebec_conscription
+        prerequisite = { focus = PGR_sav9 }
+        x = 13
+        y = 10
+        cost = 10
+        completion_reward = {
+            add_war_support = 0.05
+            add_ideas = {  
+                PGR_po_stopam_Sany
+            }
+        }
+    }
+    focus = {
+        id = PGR_conq_ALB
+        icon = GFX_goal_generic_territory_or_war
+        prerequisite = { focus = PGR_sav10 }
+        x = 12
+        y = 11
+        cost = 4       
+        cancel_if_invalid = no
+        continue_if_invalid = no
+        available = {
+            has_war = no
+        }
+        ai_will_do = {
+            factor = 4
+        }
+        completion_reward = {
+            declare_war_on = {
+                type = take_state_focus
+                target = ALB
+            }
+            add_state_core = 44
+            add_state_core = 805
+        }
+    }
+    focus = {
+        id = PGR_conq_BER
+        icon = GFX_focus_generic_attack_bulgaria
+        prerequisite = { focus = PGR_sav10 }
+        x = 14
+        y = 11
+        cost = 4       
+        cancel_if_invalid = no
+        continue_if_invalid = no
+        available = {
+            has_war = no
+        }
+        completion_reward = {
+            declare_war_on = {
+                type = take_state_focus
+                target = BER
+            }
+            add_state_core = 184
+            add_state_core = 341
+        }
+        
+    }
+    focus = {
+        id = PGR_conq_TSG
+        icon = GFX_focus_PGR_conq_TSG
+        prerequisite = { focus = PGR_conq_ALB }
+        prerequisite = { focus = PGR_conq_BER }
+        x = 13
+        y = 12
+        cost = 4       
+        cancel_if_invalid = no
+        continue_if_invalid = no
+        available = {
+            has_war = no
+        }
+        completion_reward = {
+            declare_war_on = {
+                type = take_state_focus
+                target = TSG
+            }
+            add_state_core = 797
+            add_state_core = 347
+            add_state_core = 340
+            add_state_core = 339
+        }
+    }
+    ####Промышленность####
+    ####Лудожоп####
+    focus = {
+        id = PGR_ludojop
+        icon = GFX_focus_PGR_ludojop
+        mutually_exclusive = {focus = PGR_kupec}
+		prerequisite = {
+            focus = PGR_sav1
+            }
+        x = 21
+        y = 1
+        cost = 2
+        completion_reward = {    
+        }
+    }
+    focus = {
+        id = PGR_ludojop2
+        icon = GFX_goal_generic_build_tank
+        prerequisite = {focus = PGR_ludojop}
+        x = 21
+        y = 2
+        cost = 10
+        available = {
+            controls_state = 186
+        }
+        completion_reward = { 
+            add_mio = PGR_sumka_kobura
+            186 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = arms_factory
+                    level = 3
+                    instant_build = yes
+                }
+            }
+        }
+    }
+    focus = {
+        id = PGR_ludojop2_scince
+        icon = GFX_goal_generic_small_arms
+        prerequisite = {focus = PGR_ludojop}
+        x = 19
+        y = 2
+        cost = 5
+        completion_reward = {
+            add_tech_bonus = {
+					name = infantry_bonus
+					bonus = 1.0
+					uses = 2
+					category = infantry_weapons
+			}
+		} 
+    }
+    focus = {
+        id = PGR_ludojop3
+        icon = GFX_goal_generic_construct_mil_factory
+        prerequisite = {focus = PGR_ludojop2}
+        x = 21
+        y = 3
+        cost = 10
+        available = {
+            controls_state = 186
+        }
+        completion_reward = { 
+            186 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = arms_factory
+                    level = 1
+                    instant_build = yes
+                }
+            }
+        }
+    }
+    ####Греческий купец####
+    focus = {
+        id = PGR_kupec
+        icon = GFX_focus_PGR_kupec
+        mutually_exclusive = {focus = PGR_ludojop}
+		prerequisite = {
+            focus = PGR_sav1
+            }
+        x = 25
+        y = 1
+        cost = 2
+        completion_reward = {    
+        }
+    }
+    focus = {
+        id = PGR_kupec2
+        icon = GFX_goal_generic_army_motorized
+        prerequisite = {focus = PGR_kupec}
+        x = 25
+        y = 2
+        cost = 10
+        available = {
+            controls_state = 185
+        }
+        completion_reward = { 
+           185 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 3
+                    instant_build = yes
+                }
+            }    
+        }
+    }
+    focus = {
+        id = PGR_kupec2_scince
+        icon = GFX_goal_generic_production
+        prerequisite = {focus = PGR_kupec}
+        x = 27
+        y = 2
+        cost = 5
+        completion_reward = { 
+            add_tech_bonus = {
+							name = motorized_bonus
+							bonus = 1.0
+							uses = 2
+							category = motorized_equipment
+			}
+        }
+    }
+    focus = {
+        id = PGR_kupec3
+        icon = GFX_goal_generic_construct_civ_factory
+        prerequisite = {focus = PGR_kupec2}
+        x = 25
+        y = 3
+        cost = 10
+        available = {
+            controls_state = 185
+        }
+        completion_reward = { 
+           185 = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                    instant_build = yes
+                }
+            }    
+        }
+    }
+    focus = {
+        id = PGR_econ1
+        icon = GFX_focus_generic_industry_1
+        prerequisite = {
+            focus = PGR_kupec
+            focus = PGR_ludojop
+        }
+        x = 23
+        y = 2
+        cost = 10
+        available = {
+            controls_state = 731
+        }
+        completion_reward = { 
+           731 = {
+                add_extra_state_shared_building_slots = 3
+            }    
+        }
+    }
+    focus = {
+        id = PGR_econ2
+        icon = GFX_goal_generic_construct_infrastructure
+        prerequisite = {focus = PGR_econ1}
+        x = 23
+        y = 3
+        cost = 10
+        bypass = {
+					custom_trigger_tooltip = {
+							tooltip = infrastructure_effort_tt
+							all_owned_state = {
+									free_building_slots = {
+											building = infrastructure
+											size < 1
+										}
+								}
+						}
+				}
+			complete_tooltip = {
+					add_building_construction = {
+							type = infrastructure
+							level = 1
+							instant_build = yes
+						}
+					add_building_construction = {
+							type = infrastructure
+							level = 1
+							instant_build = yes
+						}
+				}
+			completion_reward = {
+					random_owned_controlled_state = {
+							limit = {
+									free_building_slots = {
+											building = infrastructure
+											size > 0
+										}
+									OR = {
+											is_in_home_area = yes
+											NOT = {
+													owner = {
+															any_owned_state = {
+																	free_building_slots = {
+																			building = infrastructure
+																			size > 0
+																		}
+																	is_in_home_area = yes
+																}
+														}
+												}
+										}
+								}
+							add_building_construction = {
+									type = infrastructure
+									level = 1
+									instant_build = yes
+								}
+						}
+					random_owned_controlled_state = {
+							limit = {
+									free_building_slots = {
+											building = infrastructure
+											size > 1
+										}
+									OR = {
+											is_in_home_area = yes
+											NOT = {
+													owner = {
+															any_owned_state = {
+																	free_building_slots = {
+																			building = infrastructure
+																			size > 1
+																		}
+																	is_in_home_area = yes
+																}
+														}
+												}
+										}
+								}
+							add_building_construction = {
+									type = infrastructure
+									level = 2
+									instant_build = yes
+								}
+						}
+				}
+    }
+    focus = {
+        id = PGR_econ3
+        icon = GFX_goal_generic_army_motorized
+        prerequisite = {focus = PGR_econ2}
+        x = 23
+        y = 4
+        cost = 5
+        available = {
+            controls_state = 47
+        }
+        completion_reward = { 
+           47 = {
+                add_resource = {
+					type = coal
+					amount = 12
+				}
+            }    
+        }
+    }
+    focus = {
+        id = PGR_econ4
+        icon = GFX_focus_research
+        prerequisite = {focus = PGR_econ3}
+        x = 23
+        y = 5
+        cost = 10
+        completion_reward = { 
+            add_research_slot = 1  
+        }
+    }
+    focus = {
+        id = PGR_econ5
+        icon = GFX_focus_research
+        prerequisite = {
+            focus = PGR_kupec3
+            focus = PGR_ludojop3
+            }
+        x = 23
+        y = 6
+        available = {
+					num_of_factories > 40
+				}
+        cost = 10
+        completion_reward = { 
+            add_research_slot = 1  
+        }
+    }
+	
+    
+    ####Армия####
+    focus = {
+        id = PGR_uch
+        icon = GFX_goal_generic_allies_build_infantry
+		 prerequisite = {
+            focus = PGR_sav1
+            }
+        x = 5
+        y = 1
+        cost = 4
+        completion_reward = { 
+            army_experience = 5
+            air_experience = 5
+            navy_experience = 5
+            731 = {
+							add_building_construction = {
+									type = bunker
+									level = 2
+									instant_build = yes
+									province = 11818
+							}
+							add_building_construction = {
+									type = bunker
+									level = 2
+									instant_build = yes
+									province = 3526
+							}
+			}
+        }
+    }
+    focus = {
+        id = PGR_navy1
+        icon = GFX_focus_PGR_navy1
+        prerequisite = {focus = PGR_uch}
+        x = 3
+        y = 2
+        cost = 10
+        completion_reward = {  
+            add_ideas = {
+                PGR_navy1
+            }
+        }
+    }
+    focus = {
+        id = PGR_navy2
+        icon = GFX_goal_generic_build_navy
+        prerequisite = {focus = PGR_navy1}
+        x = 3
+        y = 3
+        cost = 5
+        available = {
+            controls_state = 187
+        }
+        completion_reward = {  
+            navy_experience = 10
+            187 = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = dockyard
+                    level = 3
+                    instant_build = yes
+                }
+            }   
+        }
+    }
+    focus = {
+        id = PGR_navy3
+        icon = GFX_goal_generic_navy_submarine
+        prerequisite = {focus = PGR_navy2}
+        x = 3
+        y = 4
+        cost = 5
+        completion_reward = {
+            add_tech_bonus = {
+                name = ss_bonus
+				bonus = 1.0
+				uses = 2
+				category = ss_tech
+            }
+        }
+    }
+    focus = {
+        id = PGR_avia1
+        icon = GFX_goal_generic_build_airforce
+        prerequisite = {focus = PGR_uch}
+        x = 5
+        y = 2
+        cost = 10
+        completion_reward = {  
+            add_ideas = {
+                PGR_avia1
+            }
+        }
+    }
+    focus = {
+		id = PGR_avia2
+        prerequisite = {focus = PGR_avia1}
+		icon = GFX_goal_generic_air_fighter
+		cost = 5
+		x = 5
+		y = 3
+			complete_tooltip = {
+					if = {
+							limit = {
+									has_country_flag = aviation_effort_AB
+								}
+							add_building_construction = {
+									type = air_base
+									level = 2
+									instant_build = yes
+								}
+						}
+					add_doctrine_cost_reduction = {
+							name = air_doc_bonus
+							cost_reduction = 0.5
+							uses = 1
+							category = air_doctrine
+						}
+				}
+			completion_reward = {
+					air_experience = 5
+					if = {
+							limit = {
+									capital_scope = {
+											NOT = {
+													free_building_slots = {
+															building = air_base
+															size > 1
+														}
+												}
+										}
+								}
+							random_owned_controlled_state = {
+									limit = {
+											free_building_slots = {
+													building = air_base
+													size > 1
+												}
+										}
+									add_building_construction = {
+											type = air_base
+											level = 2
+											instant_build = yes
+										}
+									ROOT = {
+											set_country_flag = aviation_effort_AB
+										}
+								}
+						}
+					if = {
+							limit = {
+									capital_scope = {
+											free_building_slots = {
+													building = air_base
+													size > 1
+												}
+										}
+								}
+							capital_scope = {
+									add_building_construction = {
+											type = air_base
+											level = 2
+											instant_build = yes
+										}
+									ROOT = {
+											set_country_flag = aviation_effort_AB
+										}
+								}
+						}
+					
+			}
+	}
+    focus = {
+        id = PGR_avia3
+        icon = GFX_goal_generic_air_doctrine
+        prerequisite = {focus = PGR_avia2}
+        x = 5
+        y = 4
+        cost = 5
+        completion_reward = {  
+            air_experience = 25
+            add_doctrine_cost_reduction = {
+						name = air_doc_bonus
+						cost_reduction = 0.5
+						uses = 1
+						category = air_doctrine
+					}
+            }
+        }   
+    focus = {
+        id = PGR_army1
+        icon = GFX_focus_PGR_hoplites
+        prerequisite = {focus = PGR_uch}
+        x = 7
+        y = 2
+        cost = 10
+        ai_will_do = {
+            factor = 4
+        }
+        completion_reward = {  
+            add_ideas = {
+                PGR_spirit_hoplites
+            }
+        }
+    }
+    focus = {
+        id = PGR_army2
+        icon = GFX_goal_generic_army_doctrines
+        prerequisite = {focus = PGR_army1}
+        x = 7
+        y = 3
+        cost = 5
+        completion_reward = {  
+					army_experience = 55
+					add_doctrine_cost_reduction = {
+							name = land_doc_bonus
+							cost_reduction = 0.5
+							uses = 1
+							category = land_doctrine
+						}
+				}
+    }
+    focus = {
+		id = PGR_army3
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = PGR_army2 }
+		x = 7
+		y = 4
+		relative_position_id = interventionism_focus
+		cost = 5
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+            army_experience = 55
+			add_tech_bonus = {
+				name = PGR_uplift_the_mountain_brigades
+				bonus = 1
+				uses = 2
+				category = mountaineers_tech
+			}
+		}
+	}  
+}

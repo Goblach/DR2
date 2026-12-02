@@ -614,6 +614,74 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/OMS_psihodel_v_army.dds"	
 	}
 	SpriteType = {
+        name = "GFX_idea_PGR_new_BMW_logo"
+        texturefile = "gfx/interface/ideas/idea_PGR_new_BMW_logo.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_seo.dds"
+        texturefile = "gfx/interface/ideas/idea_PGR_seo.dds.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_mundfish"
+        texturefile = "gfx/interface/ideas/idea_PGR_mundfish.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_navy1"
+        texturefile = "gfx/interface/ideas/idea_PGR_navy1.dds"
+    }
+	SpriteType = {
+        name = "GFX_idea_PGR_hoplites"
+        texturefile = "gfx/interface/ideas/idea_PGR_hoplites.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_boevie_pidarasdi"
+        texturefile = "gfx/interface/ideas/idea_PGR_boevie_pidarasdi.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_madness_improved"
+        texturefile = "gfx/interface/ideas/idea_PGR_madness_improved.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_madness"
+        texturefile = "gfx/interface/ideas/idea_PGR_madness.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_command_prof"
+        texturefile = "gfx/interface/ideas/idea_PGR_command_prof.dds"
+    }
+	SpriteType = {
+        name = "GFX_idea_PGR_Giros"
+        texturefile = "gfx/interface/ideas/idea_PGR_Giros.dds"
+    }
+	SpriteType = {
+        name = "GFX_idea_PGR_new_BMW_logo"
+        texturefile = "gfx/interface/ideas/idea_PGR_new_BMW_logo.dds"
+    }
+	SpriteType = {
+        name = "GFX_idea_PGR_seo"
+        texturefile = "gfx/interface/ideas/idea_PGR_seo.dds"
+    }
+	SpriteType = {
+        name = "GFX_idea_PGR_kupec"
+        texturefile = "gfx/interface/ideas/idea_PGR_kupec.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_eliot"
+        texturefile = "gfx/interface/ideas/idea_PGR_eliot.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_ludojop"
+        texturefile = "gfx/interface/ideas/idea_PGR_ludojop.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_chicken"
+        texturefile = "gfx/interface/ideas/idea_PGR_chicken.dds"
+    }
+    SpriteType = {
+        name = "GFX_idea_PGR_klava"
+        texturefile = "gfx/interface/ideas/idea_PGR_klava.dds"
+    }
+	SpriteType = {
 		name = "GFX_idea_"
 		texturefile = "gfx/interface/ideas/.dds"	
 	}

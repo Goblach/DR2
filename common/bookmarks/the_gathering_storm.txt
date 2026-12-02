@@ -291,6 +291,20 @@ bookmarks = {
 				IRQ_baas
 			}
 		}
+		"PGR"={
+			minor = yes
+			history = "PGR_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				PGR_seo_gyros
+				PGR_trash_streams
+			}
+			focuses = {
+				PGR_sav1
+				PGR_sav9
+				PGR_conq_TSG
+			}
+		}
 		
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !

@@ -1,0 +1,112 @@
+ characters = {
+    PGR_chicken = {
+		name = "Курица"
+		portraits = {
+			civilian = {
+				small = "GFX_idea_PGR_chicken"
+			}
+		}
+		advisor = {
+    		slot = political_advisor
+			idea_token = PGR_chicken	
+			allowed = {
+				original_tag = PGR	
+			}			
+			traits = { popular_figurehead }
+			ai_will_do = {
+				factor = 1
+			}
+	    }
+	}
+    PGR_klava = {
+		name = "Клава Кока"
+
+		portraits = {
+			civilian = {
+				small = "GFX_idea_PGR_klava"
+			}
+		}
+		advisor = {
+            cost = 100
+    		slot = political_advisor
+			idea_token = PGR_klava
+			visible = {
+            	has_completed_focus = PGR_sav8
+        	}
+			allowed = {
+				original_tag = PGR	
+			}	
+            available = {
+                has_completed_focus = PGR_wife2
+            }		
+			traits = { first_lady }
+			ai_will_do = {
+				factor = 1
+			}
+	    }
+	}
+    PGR_ludojop = {
+		name = "Лудожоп"
+		portraits = {
+			civilian = {
+				small = "GFX_idea_PGR_ludojop"
+			}
+		}
+		advisor = {
+    		slot = political_advisor
+			idea_token = PGR_ludojop
+			allowed = {
+				original_tag = PGR	
+			}	
+            available = {
+                has_completed_focus = PGR_ludojop
+            }		
+			traits = { war_industrialist }
+			ai_will_do = {
+				factor = 1
+			}
+	    }
+	}
+    PGR_kupec = {
+		name = "Греческий купец"
+		portraits = {
+			civilian = {
+				small = "GFX_idea_PGR_kupec"
+			}
+		}
+		advisor = {
+    		slot = political_advisor
+			idea_token = PGR_kupec
+			allowed = {
+				original_tag = PGR	
+			}	
+            available = {
+                has_completed_focus = PGR_kupec
+            }		
+			traits = { captain_of_industry }
+			ai_will_do = {
+				factor = 1
+			}
+	    }
+	}
+    PGR_eliot = {
+		name = "Эллиот Пейдж"
+		portraits = {
+			civilian = {
+				small = "GFX_idea_PGR_eliot"
+			}
+		}
+		advisor = {
+            cost = 150
+    		slot = theorist	
+			idea_token = PGR_eliot
+			allowed = {
+				original_tag = PGR	
+			}			
+			traits = { military_theorist }
+			ai_will_do = {
+				factor = 1
+			}
+	    }
+	}
+ }

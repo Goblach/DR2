@@ -1,0 +1,30 @@
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################
+PGR_sumka_kobura = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_generic_infantry_equipment_manufacturer_2	
+	available = {		
+        owner = {has_completed_focus = PGR_ludojop2}
+	}
+	allowed = {	
+		tag = PGR
+	}
+}
+PGR_new_BMW = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_PGR_new_BMW_logo
+	available = {		
+        owner = {has_completed_focus = PGR_kupec2}
+	}
+	allowed = {	
+		tag = PGR
+	}
+}

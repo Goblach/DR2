@@ -1,0 +1,71 @@
+add_namespace = PGR_events
+
+country_event = {
+    id = PGR_events.1
+    title = PGR_events.1.t
+    desc = PGR_events.1.d
+    picture = GFX_report_event_PGR_1
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = PGR_events.1.a
+    }
+}
+country_event = {
+    id = PGR_events.2
+    title = PGR_events.2.t
+    desc = PGR_events.2.d
+    picture = GFX_report_event_PGR_k1
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = PGR_events.2.a
+    }
+}
+country_event = {
+    id = PGR_events.3
+    title = PGR_events.3.t
+    desc = PGR_events.3.d
+    picture = GFX_report_event_PGR_k2
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = PGR_events.3.a
+		add_stability = -0.05
+    }
+}
+country_event = {
+    id = PGR_events.4
+    title = PGR_events.4.t
+    desc = PGR_events.4.d
+    picture = GFX_report_event_PGR_9
+    
+    is_triggered_only = yes
+    
+    option = {
+        name = PGR_events.4.a
+    }
+}
+country_event = {
+    id = PGR_events.koka
+    title = PGR_events.koka.t
+    desc = PGR_events.koka.d
+    picture = GFX_report_event_PGR_wife2
+    trigger = {
+        tag = PGR
+        has_completed_focus = PGR_sav8
+        has_completed_focus = PGR_wife1
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    is_triggered_only = yes
+    option = {
+        name = PGR_events.koka.a
+        custom_effect_tooltip = PGR_events.koka.a.custom_tt
+    }
+}
+    

@@ -11985,6 +11985,34 @@ spriteTypes = {
 	###mod###
 	
 	SpriteType = {
+        name = "GFX_focus_PGR_ludojop_shine"
+        texturefile = "gfx/interface/goals/focus_PGR_ludojop.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        blendMode = "ADDITIVE"
+        rotation = 0.0
+        scale = 1.0
+        alpha = 0.0
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_kupec_shine"
+        texturefile = "gfx/interface/goals/focus_PGR_kupec.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        blendMode = "ADDITIVE"
+        rotation = 0.0
+        scale = 1.0
+        alpha = 0.0
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_sav1_shine"
+        texturefile = "gfx/interface/goals/focus_PGR_sav1.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        blendMode = "ADDITIVE"
+        rotation = 0.0
+        scale = 1.0
+        alpha = 0.0
+    }
+	
+	SpriteType = {
 		name = "GFX_POK_skull_crown_shine"
 		texturefile = "gfx/interface/goals/POK_skull_crown.dds"
 				effectFile = "gfx/FX/buttonstate.lua"

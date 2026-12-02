@@ -1,0 +1,205 @@
+ideas = {
+    country = {
+        PGR_seo_gyros = {
+            allowed_civil_war = {
+                always = no
+            }
+	        picture = PGR_seo
+            modifier = {
+                stability_factor = -0.3
+                political_power_gain = -0.2
+            }
+        }
+	    PGR_seo_gyros_improved1 = {
+            allowed_civil_war = {
+                always = no
+            }
+            picture = PGR_seo
+            modifier = {
+		        stability_factor = -0.25
+		        political_power_gain = -0.2
+            }
+        }
+        PGR_seo_gyros_improved2 = {
+            allowed_civil_war = {
+                always = no
+            }
+            picture = PGR_seo
+            modifier = {
+		        stability_factor = -0.2
+		        political_power_gain = -0.2
+            }
+        }
+        PGR_seo_gyros_improved3 = {
+            allowed_civil_war = {
+                always = no
+            }
+            picture = PGR_seo
+            modifier = {
+		        stability_factor = -0.2
+		        political_power_gain = -0.15
+            }
+        }
+	    PGR_trash_streams = {
+            picture = PGR_madness
+        	modifier = {
+                consumer_goods_factor = 0.05
+        		opinion_gain_monthly_factor = -0.5 
+        		production_factory_max_efficiency_factor = 0.05
+                surrender_limit = -0.25
+    	    }
+        }
+        PGR_trash_streams_improved = {
+            picture = PGR_madness_improved
+        	modifier = {
+                ai_focus_defense_factor = 0.3
+        		opinion_gain_monthly_factor = -0.25 
+        		production_factory_max_efficiency_factor = 0.05
+                surrender_limit = -0.25
+    	    }
+        }
+        PGR_boevie_pidarasdi = {
+            picture = PGR_boevie_pidarasdi
+        	modifier = {
+        		opinion_gain_monthly_factor = -0.2 
+        		army_core_defence_factor = 0.15
+                drift_defence_factor = 0.1
+    	    }
+        }
+        PGR_po_stopam_Sany = {
+            picture = generic_victors_of_ww1
+        	modifier = {
+        		acclimatization_hot_climate_gain_factor = 0.25
+                max_command_power = 25
+                army_speed_factor= 0.1
+                out_of_supply_factor = -0.1
+    	    }
+        }
+        PGR_spirit_hoplites = {
+            picture = PGR_hoplites
+        	modifier = {
+                army_org_factor = 0.1
+                conscription_factor = 0.1
+    	    }
+        }
+        PGR_navy1 = {
+            picture = PGR_navy1
+        	modifier = {
+                consumer_goods_factor = -0.05
+            }
+            equipment_bonus = {
+				    convoy = {
+				        build_cost_ic = -0.1				
+					    instant = yes
+				    }
+    	    }
+        }
+        PGR_avia1 = {
+            picture = generic_bomber_production_diverted
+            equipment_bonus = {
+				small_plane_airframe = {
+                    instant = yes
+                    build_cost_ic = -0.10
+			    }
+                small_plane_cas_airframe = {		
+					instant = yes
+                    build_cost_ic = -0.10
+    	        }
+            }
+        }
+    }
+    industrial_concern = {
+        PGR_command_prof = {
+            cost = 50
+			picture = idea_PGR_command_prof
+			allowed = {
+				original_tag = PGR
+			}
+			available = {
+                has_completed_focus = PGR_good1
+            }
+			modifier = {
+                research_speed_factor = 0.07
+            }
+			ai_will_do = {
+				factor = 3
+			}
+		}
+        PGR_Giros = {
+			picture = idea_PGR_Giros
+			allowed = {
+				original_tag = PGR
+			}
+            modifier = {
+                consumer_goods_factor = -0.05
+            }
+			research_bonus = {
+				industry = 0.05
+			}
+			ai_will_do = {
+				factor = 2
+			}
+			traits = { industrial_concern }
+		}
+        PGR_mundfish = {
+            picture = idea_PGR_mundfish
+            available = {
+                controls_state = 183		
+		    }
+			
+			    allowed = {
+				    original_tag = PGR
+			    }
+			
+			    research_bonus = {
+				    electronics = 0.15
+			    }
+                ai_will_do = {
+				    factor = 2
+			    }
+			    traits = { electronics_concern }
+        }
+    }
+    materiel_manufacturer = {
+        designer = yes
+        
+        PGR_sumka_kobura = {
+            picture = generic_infantry_equipment_manufacturer_2
+		
+		    available = {		
+                has_completed_focus = PGR_ludojop2
+		    }
+
+			
+			allowed = {
+				original_tag = PGR
+			}
+			
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+			
+			traits = { infantry_equipment_manufacturer }
+			
+			ai_will_do = {
+				factor = 2
+			}
+		}
+        PGR_new_BMW = {
+            picture = idea_PGR_new_BMW_logo
+		    available = {		
+                has_completed_focus = PGR_kupec2
+		    }
+			allowed = {
+				original_tag = PGR
+			}
+			
+			research_bonus = {
+				motorized_equipment = 0.15
+			}
+			
+			traits = { motorized_equipment_manufacturer }
+		}
+    }
+}
+

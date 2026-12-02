@@ -2243,3 +2243,35 @@ news_event = { #Ничего_не_происходит
 		name = dk_news.106.a
 	}
 }
+news_event = {
+    id = dk_news.107
+    title = dk_news.107.t
+    desc = dk_news.107.d
+    picture = GFX_report_event_generic_city_capture
+    major = yes
+    trigger = {
+        797 = { is_controlled_by = PGR }
+        NOT = { has_global_flag = DR_fall_of_tsargrad_PGR }
+    }
+    
+    mean_time_to_happen = {
+        days = 1
+    }
+    
+    immediate = {
+        set_global_flag = DR_fall_of_tsargrad_PGR
+    }
+    
+    fire_only_once = yes
+    
+    option = {
+        name = dk_news.107.a
+        set_province_name = {
+				id = 9833
+				name = "Ленополь"
+			}
+        797 = {
+            set_state_name = "Ленополь"
+        }
+    }
+}

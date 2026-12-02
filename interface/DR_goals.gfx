@@ -2602,4 +2602,49 @@ spriteTypes = {
 		name = "GFX_PBG_end_of_the_line"
 		texturefile = "gfx/interface/goals/PBG_end_of_the_line.dds"
 	}
+	
+	SpriteType = {
+        name = "GFX_focus_PGR_sav1"
+        texturefile = "gfx/interface/goals/focus_PGR_sav1.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_sav3"
+        texturefile = "gfx/interface/goals/focus_PGR_sav3.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_sav5"
+        texturefile = "gfx/interface/goals/focus_PGR_sav5.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_sav9"
+        texturefile = "gfx/interface/goals/focus_PGR_sav9.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_ludojop"
+        texturefile = "gfx/interface/goals/focus_PGR_ludojop.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_kupec"
+        texturefile = "gfx/interface/goals/focus_PGR_kupec.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_navy1"
+        texturefile = "gfx/interface/goals/focus_PGR_navy1.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_boevie_pidarasdi"
+        texturefile = "gfx/interface/goals/focus_PGR_boevie_pidarasdi.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_madness_improved"
+        texturefile = "gfx/interface/goals/focus_PGR_madness_improved.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_hoplites"
+        texturefile = "gfx/interface/goals/focus_PGR_hoplites.dds"
+    }
+    SpriteType = {
+        name = "GFX_focus_PGR_conq_TSG"
+        texturefile = "gfx/interface/goals/focus_PGR_conq_TSG.dds"
+    }
 }	
