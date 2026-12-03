@@ -443,6 +443,31 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_dkr_shelby_bochi.dds"
 	}
 	
+	spriteType = { 
+		name = "GFX_report_event_PGR_1"
+		texturefile = "gfx/event_pictures/report_event_PGR_1.dds"
+	}
+	
+	spriteType = { 
+		name = "GFX_report_event_PGR_9"
+		texturefile = "gfx/event_pictures/report_event_PGR_9.dds"
+	}
+	
+	spriteType = { 
+		name = "GFX_report_event_PGR_k1"
+		texturefile = "gfx/event_pictures/report_event_PGR_k1.dds"
+	}
+	
+	spriteType = { 
+		name = "GFX_report_event_PGR_k2"
+		texturefile = "gfx/event_pictures/report_event_PGR_k2.dds"
+	}
+	
+	spriteType = { 
+		name = "GFX_report_event_PGR_wife2"
+		texturefile = "gfx/event_pictures/report_event_PGR_wife2.dds"
+	}
+	
 	###НОВОСТНЫЕ
 	
 	spriteType = {
