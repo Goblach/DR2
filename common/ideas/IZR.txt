@@ -7,7 +7,6 @@ ideas = {
 			    modifier = {
 			    political_power_factor = 0.1
 				stability_factor = 0.1
-				consumer_goods_factor = -0.05
 				conscription = 0.01
 				army_core_defence_factor = 0.1
                 army_core_attack_factor = 0.1
@@ -21,8 +20,8 @@ ideas = {
 			    modifier = {
 			    war_support_factor = -0.15
 				stability_weekly = -0.01
+				conscription_factor = -0.35
 				resistance_target = 0.15
-				fascism_drift = 0.03
 			    }
 		    }
 			
@@ -32,8 +31,7 @@ ideas = {
 			
 			    modifier = {
 			    war_support_factor = -0.075
-				conscription_factor = -0.075
-				fascism_drift = 0.015
+				conscription_factor = -0.35
 			    }
 		    }
 			
@@ -45,7 +43,6 @@ ideas = {
 			    war_support_factor = -0.15
 				stability_weekly = -0.01
 				resistance_target = 0.15
-				anarhostalinism_drift = 0.03
 			    }
 		    }
 			
@@ -55,8 +52,20 @@ ideas = {
 			
 			    modifier = {
 			    war_support_factor = -0.075
-				stability_weekly = -0.075
-				anarhostalinism_drift = 0.015
+				#stability_weekly = -0.0075
+			    }
+		    }
+			
+			IZR_Haredi = {
+
+			picture = raj_marginalized_muslim_community_angry
+			
+			    modifier = {
+				consumer_goods_factor = 0.15
+				monthly_population = 0.3
+				mobilization_laws_cost_factor = 1.0 
+			    war_support_weekly  = -0.001
+				conscription_factor = -0.1
 			    }
 		    }
 			

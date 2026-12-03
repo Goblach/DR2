@@ -2,16 +2,16 @@
 state={
 	id=454
 	name="STATE_454" #Palestine
-	manpower = 933142
+	manpower = 14676193
 	
-	state_category = rural
+	state_category =  metropolis
 
 	history={
 		owner = IZR
 		buildings = {
 			infrastructure = 3 #was: 5
-			industrial_complex = 1
-			arms_factory = 1
+			industrial_complex = 2
+			arms_factory = 3
 			air_base = 2
 			4206 = {
 				naval_base = 3

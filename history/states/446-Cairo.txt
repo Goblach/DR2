@@ -25,6 +25,7 @@ state={
 			4073 3 
 		}
 		
+		set_demilitarized_zone = yes
 		add_core_of = EGY
 		add_claim_by = IZR
 	}

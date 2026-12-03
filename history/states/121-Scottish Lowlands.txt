@@ -8,7 +8,6 @@ state={
 
 	history={
 	    add_core_of = FSK     
-		add_core_of = KOF
 		add_claim_by = UKE
 		add_claim_by = UBR
 		add_claim_by = PBG

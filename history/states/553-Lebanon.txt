@@ -2,9 +2,9 @@
 state={
 	id=553
 	name="STATE_553"
-	manpower = 1104000
+	manpower = 5593000
 	
-	state_category = town
+	state_category = city
 
 	history={
 		owner = IZR
@@ -21,6 +21,7 @@ state={
 			}
 		}
 		set_demilitarized_zone = yes
+		add_core_of = TSB
 		add_claim_by = SIR
 		start_resistance = yes
 		set_resistance = 30

@@ -2,10 +2,10 @@
 state={
 	id=455
 	name="STATE_455"
-	manpower = 932000
+	manpower = 10928721	
 	
-	state_category = rural
-
+	state_category = city
+	
 	history={
 		owner = IZR
 		buildings = {
@@ -20,6 +20,7 @@ state={
 			11976 1 
 		}
 		set_demilitarized_zone = yes
+		add_core_of = ARV
 		start_resistance = yes
 		set_resistance = 30
 		set_compliance = 10
