@@ -107,6 +107,14 @@ ideas = {
     	        }
             }
         }
+		
+		PGR_good2 = {
+            picture = generic_victors_of_ww1
+            modifier = {
+                 consumer_goods_factor = 0.02
+				 stability_factor = 0.1
+    	    }
+        }
     }
     industrial_concern = {
         PGR_command_prof = {
@@ -120,6 +128,7 @@ ideas = {
             }
 			modifier = {
                 research_speed_factor = 0.07
+				experience_gain_army = 0.01
             }
 			ai_will_do = {
 				factor = 3

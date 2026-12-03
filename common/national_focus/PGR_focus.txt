@@ -185,7 +185,7 @@ focus_tree = {
         y = 7
         cost = 10
 		completion_reward = {
-            add_stability = 0.01
+		add_ideas = PGR_good2
         }
     }
     focus = {
