@@ -70,3 +70,27 @@ country_event = { #выбор флага Шотландии
 			} 
 	}
 }
+
+#Шотландцы против Кельтов
+country_event = {
+	id = FSK.3
+	title = FSK.3.t
+	desc = FSK.3.d
+	picture = GFX_report_event_japanese_soldiers_02
+	
+	fire_only_once = yes
+	
+	trigger = {
+	    tag = FSK
+        date = 4.6.7
+    }
+	
+	option = {
+	    name = FSK.3.a 	
+		    declare_war_on = {
+		        target = KOF
+		        type = annex_everything
+		    }
+		
+	}
+}

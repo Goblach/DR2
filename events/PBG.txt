@@ -1148,3 +1148,66 @@ add_political_power = -200
 				add_state_core = 119
 	}
 }
+country_event = {
+	id = PBG.27
+	title = PBG.27.t
+	desc = PBG.27.d
+	picture = GFX_report_event_japanese_soldiers_02
+	
+	fire_only_once = yes
+	
+	trigger = {
+	    tag = PBG
+        date = 4.6.0
+    }
+	
+	option = {
+	    name = PBG.27.a 
+		news_event = dk_news.57
+        UKE = {			
+		    declare_war_on = {
+		        target = PBG
+		        type = annex_everything
+		    }
+			add_state_claim = 128
+		}
+		if = {	
+		limit = {  
+	NOT = { has_completed_focus = PBG_Pinkfloyd }
+		}
+		UBR = {			
+		    declare_war_on = {
+		        target = PBG
+		        type = annex_everything
+		    }
+			declare_war_on = {
+		        target = UKE
+		        type = annex_everything
+		    }
+			declare_war_on = {
+		        target = KOF
+		        type = annex_everything
+		    }
+			add_state_claim = 128
+		}
+		}
+		if = {	
+		limit = {  NOT = { has_completed_focus = PBG_ira } }
+		KOF = {			
+		    declare_war_on = {
+		        target = PBG
+		        type = annex_everything
+		    }
+			declare_war_on = {
+		        target = UKE
+		        type = annex_everything
+		    }
+			declare_war_on = {
+		        target = UBR
+		        type = annex_everything
+		    }
+			add_state_claim = 128
+		}
+		}
+	}
+}

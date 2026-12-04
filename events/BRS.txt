@@ -750,8 +750,7 @@ country_event = {
 		load_oob = BRS_SOS_3
 		}
 		}
-					}
-		}
+		
 		else_if = {
 		limit = { 
 		country_exists = FSK
