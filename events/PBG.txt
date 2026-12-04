@@ -27,7 +27,7 @@ country_event = {
 		name = PBG.2.a
 		add_power_balance_value = {
     id = PBG_karma_balance
-    value = -0.05
+    value = -0.1
 }
 division_template = {
 					name = "Gang"
@@ -100,7 +100,7 @@ division_template = {
 		name = PBG.2.b
 		add_power_balance_value = {
     id = PBG_karma_balance 
-    value = 0.05
+    value = 0.1
 }
 division_template = {
 					name = "Gang"
@@ -195,14 +195,14 @@ country_event = {
 		name = PBG.4.a
 		add_power_balance_value = {
     id = PBG_karma_balance
-    value = -0.05
+    value = -0.1
 }
 	}
 	option = {
 		name = PBG.4.b
 		add_power_balance_value = {
     id = PBG_karma_balance 
-    value = 0.05
+    value = 0.1
 }
 	}
 	
@@ -297,7 +297,7 @@ country_event = {
 		name = PBG.6.a
 		add_power_balance_value = {
     id = PBG_karma_balance
-    value = -0.05
+    value = -0.1
 } 
 add_equipment_to_stockpile = {
 							type = infantry_equipment_0
@@ -310,7 +310,7 @@ add_equipment_to_stockpile = {
 		name = PBG.6.b
 		add_power_balance_value = {
     id = PBG_karma_balance 
-    value = 0.05
+    value = 0.1
 }
  add_equipment_to_stockpile = {
 							type = infantry_equipment_0
@@ -334,7 +334,7 @@ country_event = {
 		name = PBG.7.a
 		add_power_balance_value = {
     id = PBG_karma_balance
-    value = -0.05
+    value = -0.1
 }
 UBR = { add_stability = -0.05 }
 	}
@@ -342,7 +342,7 @@ UBR = { add_stability = -0.05 }
 		name = PBG.7.b
 		add_power_balance_value = {
     id = PBG_karma_balance 
-    value = 0.05
+    value = 0.1
 }
 	}
 	
@@ -360,7 +360,7 @@ country_event = {
 		name = PBG.8.a
 		add_power_balance_value = {
     id = PBG_karma_balance
-    value = -0.05
+    value = -0.1
 }
 add_ideas = PBG_SVOi
 add_political_power = -100
@@ -369,7 +369,7 @@ add_political_power = -100
 		name = PBG.8.b
 		add_power_balance_value = {
     id = PBG_karma_balance 
-    value = 0.05
+    value = 0.1
 }
 every_possible_country = {
 				limit = { has_character = UKE_Chris_Nolan }
