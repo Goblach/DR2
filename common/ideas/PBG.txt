@@ -44,7 +44,7 @@ ideas = {
 				has_war = no
 			}
 			modifier = {
-            consumer_goods_factor = -0.1
+            cic_construction_boost_factor = 0.25
 		    }
 	    }
 		
