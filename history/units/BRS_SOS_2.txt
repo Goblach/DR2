@@ -57,6 +57,36 @@ units = {
 		start_experience_factor = 0.1
 	}
 	division= {	
+		location = 3369
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 377
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 377
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 6103
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 6103
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 6351
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
 		location = 9484
 		division_template = "Anomaly unit" 	
 		start_experience_factor = 0.1
@@ -68,6 +98,41 @@ units = {
 	}
 	division= {	
 		location = 6221
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 6378
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 507
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 6489
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 407
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 253
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 9379
+		division_template = "Anomaly unit" 	
+		start_experience_factor = 0.1
+	}
+	division= {	
+		location = 9297
 		division_template = "Anomaly unit" 	
 		start_experience_factor = 0.1
 	}
