@@ -1076,6 +1076,7 @@ country_event = {
 	option = {
 		name = PBG.22.a
  add_ideas = PBG_love_chika
+ set_country_flag = loved
 	}
 	
 }
@@ -1092,6 +1093,7 @@ country_event = {
 	option = {
 		name = PBG.23.a
 add_ideas = PBG_love_kristina
+set_country_flag = loved
 	}
 	
 }
@@ -1108,6 +1110,7 @@ country_event = {
 	option = {
 		name = PBG.24.a
 add_ideas = PBG_love_makima
+set_country_flag = loved
 	}
 	
 }
@@ -1123,6 +1126,7 @@ country_event = {
 	option = {
 		name = PBG.25.a
 add_ideas = PBG_love_bochi
+set_country_flag = loved
 	}
 	
 }
@@ -1146,6 +1150,8 @@ add_political_power = -200
 				add_state_core = 113
 				add_state_core = 134
 				add_state_core = 119
+				
+				set_country_flag = loved
 	}
 }
 country_event = {
@@ -1221,5 +1227,66 @@ country_event = {
             }
 		}
 		}
+	}
+}
+country_event = { 
+
+	id = PBG.28
+        title = PBG.28.t
+        desc = PBG.28.d
+	picture = GFX_report_event_dkr_shelby_oper
+
+	is_triggered_only = yes
+	
+	option = {
+		name = PBG.28.a
+	add_popularity = {
+                ideology = memoism
+                popularity = 0.1
+            }
+	add_power_balance_value = {
+    id = PBG_karma_balance
+    value = 0.15 
+	}
+	}
+	option = {
+		name = PBG.28.b
+	add_power_balance_value = {
+    id = PBG_karma_balance
+    value = -0.15 
+	}
+	}
+}
+country_event = { 
+
+	id = PBG.29
+        title = PBG.29.t
+        desc = PBG.29.d
+	picture = GFX_report_event_dkr_shelby_oper
+
+	is_triggered_only = yes
+	
+	option = {
+		name = PBG.29.a
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+	add_power_balance_value = {
+    id = PBG_karma_balance
+    value = 0.15 
+	}
+	}
+	option = {
+		name = PBG.29.b
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+	add_power_balance_value = {
+    id = PBG_karma_balance
+    value = -0.15 
+	}
+	add_ideas = PBG_dodep
 	}
 }
