@@ -1155,8 +1155,6 @@ add_country_leader_trait = alpha_male
 		cost = 5,00
 		prerequisite = {
 			focus = PBG_just_a_two_of_us
-		}
-		prerequisite = {
 			focus = PBG_sigma
 		}
 		x = 9
