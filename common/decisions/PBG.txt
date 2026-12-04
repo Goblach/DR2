@@ -248,6 +248,7 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
+			NOT = { has_country_flag = loved }
 			power_balance_value = {
 						id = PBG_karma_balance
 						value > 0.6
@@ -277,6 +278,7 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
+		    NOT = { has_country_flag = loved }
 			has_completed_focus = PBG_russian_svazy
 			NOT = { country_exists = GAL }
 		}
@@ -304,6 +306,7 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
+		NOT = { has_country_flag = loved }
 			power_balance_value = {
 						id = PBG_karma_balance
 						value < -0.6
@@ -334,6 +337,7 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
+		NOT = { has_country_flag = loved }
 			power_balance_value = {
 						id = PBG_karma_balance
 						value > -0.2
@@ -369,6 +373,7 @@ add_popularity = {
 		icon = ger_mefo_bills
 
 		available = {
+		NOT = { has_country_flag = loved }
 			KOF = { has_country_leader = {
 							ruling_only = yes
 							character = KOF_Alina_Gingertail

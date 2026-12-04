@@ -241,5 +241,12 @@ ideas = {
 		    }
 	    }
 		
+		PBG_dodep = {
+			picture = idea_scraping_the_barrel
+			modifier = {
+            consumer_goods_factor = -0.1
+		    }
+	    }
+		
 	}
 }
