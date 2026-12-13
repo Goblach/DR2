@@ -20,6 +20,7 @@ ideologies = {
 			}
 			
 			pirate_anstal = {
+			can_be_randomly_selected = no
 			}
 		}
 		
@@ -84,6 +85,9 @@ ideologies = {
 			}
 			
 			anti_revisionismus = {
+			}
+			
+			brezhnevismus = {
 			}
 		}
 		

@@ -1,0 +1,28 @@
+﻿capital = 853
+
+set_research_slots = 3
+
+# Starting tech
+# clone of Yugoslavia
+set_technology = {
+	tech_support = 1
+	tech_engineers = 1
+	tech_mountaineers = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_trucks = 1
+}
+
+set_politics = {
+	ruling_party = metacommy
+	elections_allowed = no	
+}
+
+set_popularities = {
+	democratic = 55
+	anarhostalinism = 10
+	fascism = 10
+	metacommy = 25
+}
+
+recruit_character = SLV_Slavoj_ZiZek

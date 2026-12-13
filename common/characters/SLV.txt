@@ -1,0 +1,18 @@
+characters = {
+	SLV_Slavoj_ZiZek = {
+		name = "Славой Жижек"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SLV/Slavoj_ZiZek.dds"
+			}
+		}
+
+		country_leader = {
+			traits = {  }
+			desc = ""
+			ideology = metacommy_intersec
+			expire = "3000.1.1"
+			id = -1
+		}
+	}
+}
