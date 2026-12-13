@@ -1290,3 +1290,63 @@ country_event = {
 	add_ideas = PBG_dodep
 	}
 }
+
+country_event = { 
+
+	id = PBG.30
+        title = PBG.30.t
+        desc = PBG.30.d
+	picture = GFX_report_event_dkr_shelby_oper
+
+	is_triggered_only = yes
+	
+	option = {
+		name = PBG.30.a
+		add_ideas = PBG_dodep
+	}
+}
+
+country_event = { 
+
+	id = PBG.31
+        title = PBG.31.t
+        desc = PBG.31.d
+	picture = GFX_report_event_dkr_shelby_oper
+
+	is_triggered_only = yes
+	
+	option = {
+		name = PBG.31.a
+		add_ideas = PBG_dodep
+	}
+}
+
+country_event = { 
+
+	id = PBG.32
+        title = PBG.32.t
+        desc = PBG.32.d
+	picture = GFX_report_event_dkr_shelby_oper
+
+	is_triggered_only = yes
+	
+	option = {
+		name = PBG.32.a
+		add_ideas = PBG_dodep
+	}
+}
+
+country_event = { 
+
+	id = PBG.33
+        title = PBG.33.t
+        desc = PBG.33.d
+	picture = GFX_report_event_dkr_shelby_oper
+
+	is_triggered_only = yes
+	
+	option = {
+		name = PBG.33.a
+		add_ideas = PBG_dodep
+	}
+}

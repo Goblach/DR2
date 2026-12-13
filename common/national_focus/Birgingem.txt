@@ -802,6 +802,9 @@ add_equipment_to_stockpile = {
 					instant_build = yes
 				}
 			}
+			country_event = {
+							id = PBG.30
+						}
 }
 	}
 	focus = {
