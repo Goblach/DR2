@@ -1,0 +1,25 @@
+#Особенности_национальной_географии
+
+KAZ_velikiy_armia = { 
+	
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_military_plans
+	
+	cavalry_speed_factor = KAZ_velikiy_armia_cavalry_speed_factor
+	cavalry_attack_factor = KAZ_velikiy_armia_cavalry_attack_factor
+	cavalry_defence_factor = KAZ_cavalry_defence_factor
+    war_support_factor = KAZ_velikiy_armia_war_support_factor
+    experience_gain_army = KAZ_experience_gain_army
+    army_attack_factor = KAZ_velikiy_armia_army_attack_factor
+    army_morale_factor = KAZ_velikiy_armia_army_morale_factor
+    army_org_factor = KAZ_velikiy_armia_army_org_factor 
+    army_defence_factor = KAZ_velikiy_armia_army_defence_factor	
+}
+KAZ_velikiy_economic_KAZ = { 
+	
+	enable = { always = yes }
+	icon = GFX_modifiers_generic_military_plans
+	
+	army_speed_factor = 0.20
+	local_supply_impact_factor = -0.05
+}

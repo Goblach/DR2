@@ -15,6 +15,7 @@ recruit_character = KAZ_sanat
 recruit_character = KAZ_shingiz
 recruit_character = KAZ_Igor_Vihorkov
 recruit_character = KAZ_Zombie_Chan
+recruit_character = KAZ_Johnny 
 
 add_ideas = {
 limited_conscription

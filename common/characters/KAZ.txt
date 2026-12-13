@@ -94,4 +94,23 @@ characters={
         	logistics_skill = 2
         }
 	}
+	
+	KAZ_Johnny = {
+		name = "Обезьяна Джонни"
+		portraits = {
+			civilian = {
+				small = "GFX_idea_KAZ_Johnny"
+			}
+		}
+
+		advisor={
+    		slot = political_advisor
+			idea_token = KAZ_Johnny
+			allowed = {
+                original_tag = KAZ
+				
+            }
+            traits = { min_kult }
+	    }
+	}
 }

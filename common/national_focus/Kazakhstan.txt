@@ -1,0 +1,760 @@
+focus_tree = {
+	id = Kazakhstan
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = KAZ
+		}
+	}
+	default = no
+	focus = {
+		id = KAZ_orda_na_konyah
+		icon = GFX_goal_unknown
+		cost = 7
+		x = 4
+		y = 0
+        completion_reward = {
+				set_variable = {
+					KAZ_velikiy_armia_cavalry_speed_factor = 0.05
+				}
+				set_variable = {
+					KAZ_velikiy_armia_cavalry_attack_factor = 0.05
+				}
+				set_variable = {
+					KAZ_velikiy_armia_cavalry_defence_factor = 0.05
+				}
+				set_variable = {
+					KAZ_velikiy_armia_war_support_factor = 0.0
+				}
+				set_variable = {
+					KAZ_velikiy_armia_experience_gain_army = 0.0
+				}
+				set_variable = {
+					KAZ_velikiy_armia_army_attack_factor = 0.0
+				}
+				set_variable = {
+					KAZ_velikiy_armia_army_morale_factor = 0.0
+				}
+				set_variable = {
+					KAZ_velikiy_armia_army_org_factor = 0.0
+				}
+				set_variable = {
+					KAZ_velikiy_armia_army_defence_factor = 0.0
+				}
+				add_dynamic_modifier = {
+					modifier = KAZ_velikiy_armia
+				}
+				army_experience = 10
+				add_doctrine_cost_reduction = {
+					name = land_doc_bonus
+					cost_reduction = 0.5
+					uses = 1
+					category = land_doctrine
+				}
+			}				
+	}
+	focus = {
+		id = KAZ_zhymaysimba
+		icon = GFX_goal_unknown
+		cost = 7
+		x = 10
+		y = 0
+
+	}
+	focus = {
+		id = KAZ_new_holokost
+		icon = GFX_goal_unknown
+		cost = 5
+		x = 21
+		y = 0
+
+	}
+	focus = {
+		id = KAZ_pobediteli_Napoleona
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_orda_na_konyah
+		}
+		x = 2
+		y = 1
+        completion_reward = {
+				hidden_effect = {
+					add_to_variable = {
+						KAZ_velikiy_armia_army_attack_factor  = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_war_support_factor = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_experience_gain_army = 0.05 = 0.025
+					}
+				}
+				army_experience = 10
+				add_doctrine_cost_reduction = {
+					name = land_doc_bonus
+					cost_reduction = 0.5
+					uses = 1
+					category = land_doctrine
+				}
+			}    
+	}
+	focus = {
+		id = KAZ_privet
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_pobediteli_Napoleona
+		}
+		x = 2
+		y = 2
+        completion_reward = {
+				hidden_effect = {
+					add_to_variable = {
+						KAZ_velikiy_armia_army_morale_factor = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_army_org_factor = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_war_support_factor = 0.025
+					}
+				}
+				army_experience = 10
+			} 
+	}
+	focus = {
+		id = KAZ_voennaya_misl_drevnih_kazahov
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_orda_na_konyah
+		}
+		x = 4
+		y = 1
+        completion_reward = {
+				hidden_effect = {
+					add_to_variable = {
+						KAZ_velikiy_armia_cavalry_attack_factor = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_cavalry_speed_factor = 0.025
+					}
+				}
+				army_experience = 10
+			}
+	}
+	focus = {
+		id = KAZ_gugli_perviy_voin_bil_kazahom
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_voennaya_misl_drevnih_kazahov
+		}
+		x = 4
+		y = 2
+        completion_reward = {
+				hidden_effect = {
+					add_to_variable = {
+						KAZ_velikiy_armia_army_org_factor = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_army_morale_factor = 0.025
+					}
+				}
+				army_experience = 10
+			} 
+	}
+	focus = {
+		id = KAZ_dark_magic
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_orda_na_konyah
+		}
+		x = 6
+		y = 1
+        completion_reward = {
+				add_manpower = 2000
+				division_template = {
+					name = "Камышовые люди"
+					division_names_group = KAZ_KAM_01
+					template_counter = 23
+					regiments = {
+						infantry = {
+							x = 0
+							y = 0
+						}
+						infantry = {
+							x = 0
+							y = 1
+						}
+						infantry = {
+							x = 0
+							y = 2
+						}
+						infantry = {
+							x = 1
+							y = 0
+						}
+						infantry = {
+							x = 1
+							y = 1
+						}
+						infantry = {
+							x = 1
+							y = 2
+						}
+					}
+					support = {
+						artillery = {
+							x = 0
+							y = 1
+						}
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Камышовые люди\" division_template = \"Камышовые люди\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+						owner = ROOT
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Камышовые люди\" division_template = \"Камышовые люди\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+						owner = ROOT
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Камышовые люди\" division_template = \"Камышовые люди\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+						owner = ROOT
+					}
+				}
+				army_experience = 10
+			}  
+	}
+	focus = {
+		id = KAZ_otravit_vozduh
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_dark_magic
+		}
+		x = 6
+		y = 2
+
+	}
+	focus = {
+		id = KAZ_ne_tvoy_den
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_otravit_vozduh
+		}
+		prerequisite = {
+			focus = KAZ_privet
+		}
+		prerequisite = {
+			focus = KAZ_gugli_perviy_voin_bil_kazahom
+		}
+		x = 4
+		y = 3
+        completion_reward = {
+				hidden_effect = {
+					add_to_variable = {
+						KAZ_velikiy_armia_army_defence_factor = 0.025
+					}
+					add_to_variable = {
+						KAZ_velikiy_armia_army_attack_factor = 0.025
+					}
+				}
+				army_experience = 10
+				remove_ideas = KAZ_evrei_problem
+			}  
+	}
+	focus = {
+		id = KAZ_kumis
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_zhymaysimba
+		}
+		x = 8
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_nasvay
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_zhymaysimba
+		}
+		x = 10
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_problema_eletr
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_kumis
+		}
+		prerequisite = {
+			focus = KAZ_nasvay
+		}
+		x = 9
+		y = 2
+
+	}
+	focus = {
+		id = KAZ_dve_v_sirnom
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_zhymaysimba
+		}
+		x = 12
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_gugli_kazah_economic
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_nasvay
+		}
+		prerequisite = {
+			focus = KAZ_dve_v_sirnom
+		}
+		x = 11
+		y = 2
+
+	}
+	focus = {
+		id = KAZ_KiberKazakhstan
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_problema_eletr
+		}
+		prerequisite = {
+			focus = KAZ_gugli_kazah_economic
+		}
+		x = 10
+		y = 3
+
+	}
+	focus = {
+		id = KAZ_ug_sosedi
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = KAZ_new_holokost
+		}
+		x = 17
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_gulag
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = KAZ_new_holokost
+		}
+		x = 19
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_tsigan_slezi
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = KAZ_new_holokost
+		}
+		x = 21
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_export_zhen
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = KAZ_new_holokost
+		}
+		x = 23
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_export_sh
+		icon = GFX_goal_unknown
+		cost = 5
+		prerequisite = {
+			focus = KAZ_new_holokost
+		}
+		x = 25
+		y = 1
+
+	}
+	focus = {
+		id = KAZ_new_poezdka_v_USA
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = KAZ_ug_sosedi
+		}
+		prerequisite = {
+			focus = KAZ_gulag
+		}
+		prerequisite = {
+			focus = KAZ_export_zhen
+		}
+		prerequisite = {
+			focus = KAZ_export_sh
+		}
+		prerequisite = {
+			focus = KAZ_tsigan_slezi
+		}
+		x = 21
+		y = 2
+
+	}
+	focus = {
+		id = KAZ_vibory
+		icon = GFX_goal_unknown
+		cost = 10
+		prerequisite = {
+			focus = KAZ_new_poezdka_v_USA
+		}
+		x = 21
+		y = 3
+
+	}
+	focus = {
+		id = KAZ_OOSD
+		icon = GFX_goal_unknown
+		cost = 2
+		prerequisite = {
+			focus = KAZ_vibory
+		}
+		x = 15
+		y = 4
+
+	}
+	focus = {
+		id = KAZ_tradition
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_OOSD
+		}
+		x = 12
+		y = 5
+
+	}
+	focus = {
+		id = KAZ_pasporta
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_OOSD
+		}
+		x = 14
+		y = 5
+
+	}
+	focus = {
+		id = KAZ_svet_Solntselikova
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_OOSD
+		}
+		x = 16
+		y = 5
+
+	}
+	focus = {
+		id = KAZ_physics
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_OOSD
+		}
+		x = 18
+		y = 5
+
+	}
+	focus = {
+		id = KAZ_Zombie_chan
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_vibory
+		}
+		x = 21
+		y = 4
+
+	}
+	focus = {
+		id = KAZ_Nazarbaev
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_vibory
+		}
+		x = 29
+		y = 4
+
+	}
+	focus = {
+		id = KAZ_bombardirovki
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_Nazarbaev
+		}
+		x = 28
+		y = 5
+
+	}
+	focus = {
+		id = KAZ_evraziyskiy_sous
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_Nazarbaev
+		}
+		x = 30
+		y = 5
+
+	}
+	focus = {
+		id = KAZ_tsar_vo_dvortsa
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_bombardirovki
+		}
+		prerequisite = {
+			focus = KAZ_evraziyskiy_sous
+		}
+		mutually_exclusive = {
+			focus = KAZ_perevorot_Tokaeva
+			focus = KAZ_Skriptonit
+		}
+		x = 29
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_perevorot_Tokaeva
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_bombardirovki
+		}
+		prerequisite = {
+			focus = KAZ_evraziyskiy_sous
+		}
+		mutually_exclusive = {
+			focus = KAZ_tsar_vo_dvortsa
+			focus = KAZ_Skriptonit
+		}
+		x = 26
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_feminist_strana
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_tsar_vo_dvortsa
+		}
+		x = 28
+		y = 7
+
+	}
+	focus = {
+		id = KAZ_export_zhenihov
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_tsar_vo_dvortsa
+		}
+		x = 30
+		y = 7
+
+	}
+	focus = {
+		id = KAZ_new_evrey
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_export_zhenihov
+		}
+		prerequisite = {
+			focus = KAZ_feminist_strana
+		}
+		x = 29
+		y = 8
+
+	}
+	focus = {
+		id = KAZ_kibervoyska
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_new_evrey
+		}
+		x = 29
+		y = 9
+
+	}
+	focus = {
+		id = KAZ_yvashenie_k_starshim
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_tradition
+		}
+		x = 12
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_zachistka
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_pasporta
+		}
+		x = 14
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_trud_lagery
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_svet_Solntselikova
+		}
+		x = 16
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_bombi
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_physics
+		}
+		x = 18
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_ni_kapli_v_rot
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_yvashenie_k_starshim
+		}
+		prerequisite = {
+			focus = KAZ_zachistka
+		}
+		prerequisite = {
+			focus = KAZ_trud_lagery
+		}
+		prerequisite = {
+			focus = KAZ_bombi
+		}
+		x = 15
+		y = 7
+
+	}
+	focus = {
+		id = KAZ_sverhchelovek
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_new_Serbia
+		}
+		x = 26
+		y = 8
+
+	}
+	focus = {
+		id = KAZ_new_Serbia
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_perevorot_Tokaeva
+		}
+		x = 26
+		y = 7
+
+	}
+	focus = {
+		id = KAZ_Skriptonit
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_bombardirovki
+		}
+		prerequisite = {
+			focus = KAZ_evraziyskiy_sous
+		}
+		mutually_exclusive = {
+			focus = KAZ_tsar_vo_dvortsa
+			focus = KAZ_perevorot_Tokaeva
+		}
+		x = 32
+		y = 6
+
+	}
+	focus = {
+		id = KAZ_hail_Kazakhstan
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_Skriptonit
+		}
+		x = 32
+		y = 7
+
+	}
+	focus = {
+		id = KAZ_The_Sacred_Kahakh_Pact
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_hail_Kazakhstan
+		}
+		x = 32
+		y = 8
+
+	}
+	focus = {
+		id = KAZ_new_velichie_Kazakhstana
+		icon = GFX_goal_unknown
+		cost = 7
+		prerequisite = {
+			focus = KAZ_kibervoyska
+		}
+		x = 29
+		y = 10
+
+	}
+}
