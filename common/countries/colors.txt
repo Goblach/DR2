@@ -668,10 +668,10 @@ LTV = {
 	color_ui = rgb { 124 125 184 }
 }
 SLV = {
-	color = rgb { 75 77 186 }
-	color_ui = rgb { 124 125 184 }
+	color = rgb { 115 137 158 }
+	color_ui = rgb { 115 137 158 }
 }
 MNT = {
-	color = rgb { 75 77 186 }
-	color_ui = rgb { 124 125 184 }
+	color = rgb { 77  90  105 }
+	color_ui = rgb { 77  90  105 }
 }
