@@ -1317,7 +1317,31 @@ country_event = {
 	
 	option = {
 		name = PBG.31.a
-		add_ideas = PBG_dodep
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+	add_power_balance_value = {
+    id = PBG_karma_balance
+    value = 0.15 
+	}
+	}
+	option = {
+		name = PBG.31.b
+		add_popularity = {
+                ideology = memoism
+                popularity = 0.05
+            }
+	add_power_balance_value = {
+    id = PBG_karma_balance
+    value = -0.15 
+	}
+	add_tech_bonus = {
+			name = electronics_bonus
+			bonus = 1.0
+			uses = 1
+			category = electronics
+		}
 	}
 }
 
