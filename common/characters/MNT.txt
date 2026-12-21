@@ -10,7 +10,7 @@ characters = {
 		country_leader = {
 			traits = {  }
 			desc = ""
-			ideology = fascism_ideology
+			ideology = despotism
 			expire = "3000.1.1"
 			id = -1
 		}
