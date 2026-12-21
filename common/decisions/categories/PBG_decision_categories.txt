@@ -1,3 +1,19 @@
+PBG_karma_balance_of_power_category = {
+
+	icon = GFX_decision_category_saf_anti_colonialist_crusade
+	
+	allowed = {
+		tag = PBG
+	}
+
+	priority = {
+		base = 10
+	}
+
+	visible = {
+		# always = no 
+	}
+}
 PBG_tsigane = { 
     icon = military_operation
     allowed = {
@@ -5,6 +21,15 @@ PBG_tsigane = {
 	}
 	visible = {		
 	has_completed_focus = PBG_cigane
+	}
+}
+PBG_diplomacy = { 
+    icon = GFX_decision_category_saf_anti_colonialist_crusade
+    allowed = {
+		original_tag = PBG
+	}
+	visible = {		
+	has_completed_focus = PBG_diplomaticheskie_kontacti
 	}
 }
 PBG_bebra = { 

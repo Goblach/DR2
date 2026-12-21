@@ -1,9 +1,9 @@
 characters = {
-	NOD_Fedorov = {
-		name = "Евгений Федоров"
+	MNT_don_simon = {
+		name = "Сергей Симонов"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/NOD/Fedorov.dds"
+				large = "gfx/leaders/MNT/.dds"
 			}
 		}
 
@@ -11,6 +11,29 @@ characters = {
 			traits = {  }
 			desc = ""
 			ideology = fascism_ideology
+			expire = "3000.1.1"
+			id = -1
+		}
+	}
+	MNT_ksusha_kagar = {
+		name = "Ксения Кагарлицкая"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MNT/.dds"
+			}
+		}
+
+		country_leader = {
+			traits = {  }
+			desc = ""
+			ideology = metacommy_intersec
+			expire = "3000.1.1"
+			id = -1
+		}
+		country_leader = {
+			traits = {  }
+			desc = ""
+			ideology = libertanian_trockyst
 			expire = "3000.1.1"
 			id = -1
 		}

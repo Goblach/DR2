@@ -2,6 +2,7 @@ PBG_karma_balance = {
 	initial_value = 0
 	left_side = PBG_low_karma_side
 	right_side = PBG_high_karma_side
+	decision_category = PBG_karma_balance_of_power_category
 
 	side = {
 		id = PBG_low_karma_side
