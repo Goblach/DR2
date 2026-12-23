@@ -30,7 +30,13 @@ DR_reunite_Britain_category = {
    news_event = dk_news.108
   }
   else_if = {
-		limit = { country_exists = KOF }
+		limit = { 
+		country_exists = KOF
+		122 = { is_controlled_by = KOF }
+		132 = { is_controlled_by = KOF }
+		121 = { is_controlled_by = KOF }
+		120 = { is_controlled_by = KOF }
+		}
 		 news_event = dk_news.109
 		}
 else_if = {
