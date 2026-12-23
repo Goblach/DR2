@@ -2275,3 +2275,151 @@ news_event = {
         }
     }
 }
+news_event = { # Шелби объединяет
+    id = dk_news.108
+	title = dk_news.108.t
+	desc = dk_news.108.d
+	picture = GFX_news_event_shelby_idet
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.108.a
+	}
+}
+
+news_event = { # Кельты объединяют
+    id = dk_news.109
+	title = dk_news.109.t
+	desc = dk_news.109.d
+	picture = GFX_news_event_red_britain
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.109.a
+	}
+}
+
+news_event = { # Уотерс объединяет
+    id = dk_news.110
+	title = dk_news.110.t
+	desc = dk_news.110.d
+	picture = GFX_NKVD_rasstrel 
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.110.a
+	}
+}
+
+news_event = { # Королева объединяет
+    id = dk_news.111
+	title = dk_news.111.t
+	desc = dk_news.111.d
+	picture = GFX_news_event_eng_woman
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.111.a
+	}
+}
+
+news_event = { # Второй Бристольский Кризис
+    id = dk_news.112
+	title = dk_news.112.t
+	desc = dk_news.112.d
+	picture = GFX_news_event_bristol_crysis2
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.112.a
+	}
+}
+news_event = { # Бристоль победил
+    id = dk_news.113
+	title = dk_news.113.t
+	desc = dk_news.113.d
+	picture = GFX_news_event_bristol_crysis2
+	
+	major = yes
+	
+	trigger = { 
+		country_exists = BRS
+		126 = { is_controlled_by = BRS }
+		128 = { is_controlled_by = BRS }
+		122 = { is_controlled_by = BRS }
+		132 = { is_controlled_by = BRS }
+		121 = { is_controlled_by = BRS }
+		120 = { is_controlled_by = BRS }
+		338 = { is_controlled_by = BRS }
+		BRS = { has_war = no }
+		}
+		
+	fire_only_once = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.113.a
+	}
+}
+news_event = { # Победа над Бристолем
+    id = dk_news.114
+	title = dk_news.114.t
+	desc = dk_news.114.d
+	picture = GFX_news_event_bristol_crysis3
+	
+	major = yes
+	
+	trigger = {
+		NOT = {
+			country_exists = BRS
+		}
+	}
+	
+	fire_only_once = yes
+	
+	immediate = {
+		set_global_flag =  
+	}
+	
+	option = {
+		name = dk_news.114.a
+	}
+}

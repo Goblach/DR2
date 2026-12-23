@@ -486,6 +486,7 @@ country_event = {
         ai_will_do = {
 			base = 1
 		}
+		news_event = dk_news.112
 		if = {
 		limit = { 
 		country_exists = PBG

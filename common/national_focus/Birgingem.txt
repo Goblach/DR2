@@ -1208,6 +1208,9 @@ completion_reward = {
 				type = industrial_complex
 				damage = 1.0
 			}
+						}
+country_event = {
+							id = PBG.31
 						}						
 }
 	}

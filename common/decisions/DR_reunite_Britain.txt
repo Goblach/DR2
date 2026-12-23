@@ -24,6 +24,24 @@ DR_reunite_Britain_category = {
 		}
 		remove_effect = {
 			set_country_flag = reunired_britain
+			hidden_effect = {
+			if = {
+   limit = { country_exists = PBG }
+   news_event = dk_news.108
+  }
+  else_if = {
+		limit = { country_exists = KOF }
+		 news_event = dk_news.109
+		}
+else_if = {
+		limit = { country_exists = UBR }
+		 news_event = dk_news.110
+		}	
+else_if = {
+		limit = { country_exists = UKE }
+		 news_event = dk_news.111
+		}
+		}
 		}
 	}
 	

@@ -773,6 +773,30 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/news_event_DKR_godmeow.dds"
 	}
 	spriteType = { 
+		name = "GFX_news_event_red_britain"
+		texturefile = "gfx/event_pictures/news_event_red_britain.dds"
+	}
+	spriteType = { 
+		name = "GFX_news_event_shelby_idet"
+		texturefile = "gfx/event_pictures/news_event_shelby_idet.dds"
+	}
+	spriteType = { 
+		name = "GFX_news_event_ira_celts"
+		texturefile = "gfx/event_pictures/news_event_ira_celts.dds"
+	}
+	spriteType = { 
+		name = "GFX_news_event_eng_woman"
+		texturefile = "gfx/event_pictures/news_event_eng_woman.dds"
+	}
+	spriteType = { 
+		name = "GFX_news_event_bristol_crysis2"
+		texturefile = "gfx/event_pictures/news_event_bristol_crysis2.dds"
+	}
+	spriteType = { 
+		name = "GFX_news_event_bristol_crysis3"
+		texturefile = "gfx/event_pictures/news_event_bristol_crysis3.dds"
+	}
+	spriteType = { 
 		name = "GFX_report_event_dkr_boyarshinov"
 		texturefile = "gfx/event_pictures/report_event_dkr_boyarshinov.dds"
 	}
