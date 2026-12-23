@@ -2298,7 +2298,7 @@ news_event = { # Кельты объединяют
     id = dk_news.109
 	title = dk_news.109.t
 	desc = dk_news.109.d
-	picture = GFX_news_event_red_britain
+	picture = GFX_news_event_ira_celts
 	
 	major = yes
 	
@@ -2317,7 +2317,7 @@ news_event = { # Уотерс объединяет
     id = dk_news.110
 	title = dk_news.110.t
 	desc = dk_news.110.d
-	picture = GFX_NKVD_rasstrel 
+	picture = GFX_news_event_red_britain
 	
 	major = yes
 	
