@@ -30,11 +30,11 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_bop_POK_pre_side"
-		texturefile = "gfx/interface/ideas/bop_POK_pre_side.dds"
+		texturefile = "gfx/interface/bop/bop_POK_pre_side.dds"
 	}
 	spriteType = {
 		name = "GFX_bop_POK_par_side"
-		texturefile = "gfx/interface/ideas/bop_POK_par_side.dds"
+		texturefile = "gfx/interface/bop/bop_POK_par_side.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_MRD_Sarumyan"
