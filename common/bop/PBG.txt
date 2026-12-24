@@ -6,7 +6,7 @@ PBG_karma_balance = {
 
 	side = {
 		id = PBG_low_karma_side
-		icon = GFX_bop_POK_par_side
+		icon = GFX_bop_PBG_par_side
 		range = {
 			id = PBG_bebra
 			min = -1
@@ -65,7 +65,7 @@ PBG_karma_balance = {
 	
 	side = {
 		id = PBG_high_karma_side
-		icon = GFX_bop_POK_pre_side
+		icon = GFX_bop_PBG_pre_side
 		range = {
 			id = PBG_norm
 			min = 0
