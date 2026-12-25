@@ -31,7 +31,7 @@ PBG_karma_balance_of_power_category = {
 		}
 		complete_effect = {
 			add_power_balance_value = {
-				id = PBG_prepar_balance
+				id = PBG_karma_balance
 				value = -0.05
 			}
 			add_war_support = 0.01
@@ -71,7 +71,7 @@ PBG_karma_balance_of_power_category = {
 		}
 		complete_effect = {
 			add_power_balance_value = {
-				id = PBG_prepar_balance
+				id = PBG_karma_balance
 				value = 0.05
 			}
 		add_stability = 0.01			
@@ -108,7 +108,7 @@ PBG_karma_balance_of_power_category = {
 		}
 		complete_effect = {
 			add_power_balance_value = {
-				id = PBG_prepar_balance
+				id = PBG_karma_balance
 				value = -0.1
 			}
 			add_war_support = 0.02
@@ -148,7 +148,7 @@ PBG_karma_balance_of_power_category = {
 		}
 		complete_effect = {
 			add_power_balance_value = {
-				id = PBG_prepar_balance
+				id = PBG_karma_balance
 				value = 0.1
 			}
 		add_stability = 0.02			
