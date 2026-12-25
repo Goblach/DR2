@@ -7,10 +7,10 @@ PBG_karma_balance = {
 ### The "middle ground"
 	range = {
 			id = PBG_norm
-			min = -0.1
-			max = 0.1
+			min = -0.15
+			max = 0.15
 			modifier = {
-			party_popularity_stability_factor = 0.01
+			memoism_drift = -0.1
 			}
 		
 		on_activate = {
@@ -28,68 +28,68 @@ PBG_karma_balance = {
 		range = {
 			id = PBG_bebra
 			min = -1
-			max = -0.8
+			max = -0.95
 			modifier = {
-			memoism_drift = 0.05
 			stability_factor = -0.15
 			offensive_war_stability_factor = 0.15
-			defensive_war_stability_factor = -0.05
+			defensive_war_stability_factor = -0.1
 			war_support_factor = 0.1
 			consumer_goods_factor = -0.1
-			weekly_manpower = -100
 			max_command_power_mult = 0.5
 			army_org_factor = -0.05
-			attrition = -0.05
-			naval_invasion_prep_speed = 0.05
-			weekly_casualties_war_support = 0.05
+			attrition = -0.075
+			naval_invasion_prep_speed = 0.1
+			weekly_casualties_war_support = 0.005
 			training_time_army_factor = -0.15
 			scientist_research_bonus_factor = 0.1
 		}
 		}
 		range = {
 			id = PBG_ultranasral
-			min = -0.8
-			max = -0.6
+			min = -0.95
+			max = -0.75
 			modifier = {
-			memoism_drift = 0.02
 			stability_factor = -0.10
 			army_org_factor = -0.03
+			max_command_power_mult = 0.2
 			attrition = -0.05
-			naval_invasion_prep_speed = 0.01
+			naval_invasion_prep_speed = 0.05
 			training_time_army_factor = -0.05
-			scientist_research_bonus_factor = 0.03
+			scientist_research_bonus_factor = 0.05
 			}
 		}
 		range = {
 			id = PBG_nasral
-			min = -0.6
-			max = -0.4
+			min = -0.75
+			max = -0.55
 			modifier = {
-			memoism_drift = 0.01
 			stability_factor = -0.05
-			naval_invasion_prep_speed = 0.01
+			naval_invasion_prep_speed = 0.025
 			training_time_army_factor = -0.05
-			scientist_research_bonus_factor = 0.01
+			max_command_power_mult = 0.1
+			army_org_factor = -0.02
+			scientist_research_bonus_factor = 0.03
 			}
 		}
 		range = {
 			id = PBG_megaploh
-			min = -0.4
-			max = -0.25
+			min = -0.55
+			max = -0.35
 			modifier = {
 			stability_factor = -0.03
-			army_org_factor = 0.05
-			scientist_research_bonus_factor = 0.01
+			army_org_factor = -0.01
+			training_time_army_factor = -0.025
+			scientist_research_bonus_factor = 0.02
 			}
 		}
 		range = {
 			id = PBG_ploh
-			min = -0.25
-			max = -0.1
+			min = -0.35
+			max = -0.15
 			modifier = {
 			stability_factor = -0.01
-			army_org_factor = 0.02
-			party_popularity_stability_factor = 0.01
+			army_org_factor = -0.01
+			scientist_research_bonus_factor = 0.01
 			}
 		}
 	}
@@ -99,8 +99,8 @@ PBG_karma_balance = {
 		icon = GFX_bop_PBG_pre_side
 		range = {
 			id = PBG_harosh
-			min = 0.1
-			max = 0.25
+			min = 0.15
+			max = 0.35
 			modifier = {
 			war_support_factor = 0.025
 			party_popularity_stability_factor = 0.03
@@ -108,8 +108,8 @@ PBG_karma_balance = {
 		}
 		range = {
 			id = PBG_megaharosh
-			min = 0.25
-			max = 0.4
+			min = 0.35
+			max = 0.55
 			modifier = {
 			war_support_factor = 0.05
 			party_popularity_stability_factor = 0.05
@@ -117,36 +117,45 @@ PBG_karma_balance = {
 		}
 		range = {
 			id = PBG_ultramegaharosh
-			min = 0.4
-			max = 0.6
+			min = 0.55
+			max = 0.75
 			modifier = {
 			war_support_factor = 0.075
+			stability_factor = 0.02
 			party_popularity_stability_factor = 0.075
 			research_speed_factor = 0.01
+			consumer_goods_factor = 0.02
 			}
 		}
 		range = {
 			id = PBG_ultramegasuperharosh
-			min = 0.6
-			max = 0.8
+			min = 0.75
+			max = 0.95
 			modifier = {
-			stability_factor = 0.01
+			stability_factor = 0.05
 			war_support_factor = 0.075
 			party_popularity_stability_factor = 0.075
 			research_speed_factor = 0.02
+			consumer_goods_factor = 0.05
+			army_morale_factor = 0.025
+			army_org_factor = 0.025
+			offensive_war_stability_factor = -0.05
 			}
 		}
 		range = {
 			id = PBG_megabombicheskiharosh
-			min = 0.8
+			min = 0.95
 			max = 1
 			modifier = {
-			stability_factor = 0.1
+			stability_factor = 0.15
 			war_support_factor = 0.1
-			army_morale_factor = 0.15
+			army_morale_factor = 0.1
+			army_org_factor = 0.075
+			training_time_army_factor = 0.05
 			party_popularity_stability_factor = 0.1
-			offensive_war_stability_factor = -0.05
+			offensive_war_stability_factor = -0.1
 			research_speed_factor = 0.05
+			consumer_goods_factor = 0.1
 			}
 		}
 	}
