@@ -19,6 +19,7 @@ set_technology = {
 
 recruit_character = KOF_voen_sovet
 recruit_character = KOF_Alina_Gingertail
+recruit_character = KOF_Laura_McKee
 
 add_ideas = {
 limited_conscription

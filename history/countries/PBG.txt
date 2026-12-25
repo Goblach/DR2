@@ -25,6 +25,8 @@ recruit_character = PBG_Solomon_Alfi
 recruit_character = PBG_Arthur_Shelby
 recruit_character = PBG_Jonh_Shelby
 recruit_character = PBG_Mikkie_ONill
+recruit_character = PBG_Curly
+recruit_character = PBG_Polly_Gray 
 
 add_ideas = {
 	limited_conscription

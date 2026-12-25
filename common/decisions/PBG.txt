@@ -497,11 +497,11 @@ add_popularity = {
 		NOT = { has_country_flag = loved }
 			power_balance_value = {
 						id = PBG_karma_balance
-						value > -0.2
+						value > -0.25
 					}
 					power_balance_value = {
 						id = PBG_karma_balance
-						value < 0.2
+						value < 0.25
 					}
 			has_completed_focus = PBG_VEDRO_project
 		}

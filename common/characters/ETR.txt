@@ -149,6 +149,7 @@ characters={
 			cost = 150
 			slot = high_command
 			idea_token = ETR_roman_ungern_sternberg
+			visible = { has_completed_focus = ETR_monarhoslavanisti  }
 			allowed = {
 				
 			}

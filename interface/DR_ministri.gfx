@@ -1016,6 +1016,18 @@ spriteTypes = {
 		name = "GFX_idea_PBG_Solomon_Alfi"
 		texturefile = "gfx/interface/ideas/idea_PBG_Solomon_Alfi.dds"
 	}
+	spriteType = {
+		name = "GFX_idea_PBG_Polly_Gray"
+		texturefile = "gfx/interface/ideas/idea_PBG_Polly_Gray.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PBG_Curly"
+		texturefile = "gfx/interface/ideas/idea_PBG_Curly.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_KOF_Laura_McKee"
+		texturefile = "gfx/interface/ideas/idea_KOF_Laura_McKee.dds"
+	}
 	#ВНИМАНИЕ-ПРИСУТСТВУЕТ-АНИМАЦИЯ
 	#spriteType = {
 	#	name = "GFX_POK_novodvorskaya_ap"

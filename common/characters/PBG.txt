@@ -40,7 +40,7 @@ characters={
 		    id=-1
 	    }
 		field_marshal = {
-	    traits = { war_hero organisational_leader cavalry_expert }
+	    traits = { war_hero organisational_leader }
 	    skill = 7
 	    attack_skill = 7
 	    defense_skill = 7
@@ -72,6 +72,64 @@ characters={
 	    }
 	}
 	
+	PBG_Polly_Gray = {
+		name = "Полли Грей"
+		portraits = {
+			civilian = {
+				small = "GFX_idea_PBG_Polly_Gray"
+			}
+		}
+
+		advisor = {
+    		slot = political_advisor	
+			idea_token = PBG_Polly_Gray
+			allowed = {
+				
+			}			
+			traits = { financial_expert }
+			ai_will_do = {
+				factor = 1
+			}
+	    }
+	}
+	
+	PBG_Curly = {
+	name = "Кудряш"
+		portraits = {
+			army = {
+			    large = "gfx/leaders/PBG/Curly.dds"
+				small = "GFX_idea_PBG_Curly"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer cavalry_expert }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = PBG_organizovat_skachky }
+		}
+		advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = PBG_Curly
+			visible = { has_completed_focus = PBG_organizovat_skachky }
+			allowed = {
+				
+			}
+			available = {
+				
+			}
+			traits = {
+				army_cavalry_2
+			}
+			ai_will_do = {
+				base = 1
+			}
+		}
+	}
+	
 	PBG_Jonh_Shelby = {
 	name = "МРАЗИ Я ДЖОН ШЕЛБИ"
 		portraits = {
@@ -79,6 +137,15 @@ characters={
 			    large = "gfx/leaders/PBG/Jonh_Shelby.dds"
 				small = "GFX_idea_PBG/Jonh_Shelby"
 			}
+		}
+		corps_commander = {
+			traits = { politically_connected irregulars_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = PBG_za_tebya_porvu }
 		}
 	}
 	
@@ -89,6 +156,15 @@ characters={
 			    large = "gfx/leaders/PBG/Arthur_Shelby.dds"
 				small = "GFX_idea_PBG/Arthur_Shelby"
 			}
+		}
+		corps_commander = {
+			traits = { politically_connected irregulars_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { has_completed_focus = PBG_za_tebya_porvu }
 		}
 	}
 	

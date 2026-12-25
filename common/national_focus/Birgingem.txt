@@ -231,6 +231,7 @@ add_popularity = {
 		x = 6
 		y = 2
 			completion_reward = {
+					show_unit_leaders_tooltip = PBG_Curly
 					add_political_power = 100
 					add_stability = 0.1
 					add_manpower = 2000
@@ -310,26 +311,8 @@ add_popularity = {
 							id = PBG_karma_balance
 							value = 0.2
 						}
-					add_corps_commander_role = {
-							character = PBG_Jonh_Shelby
-							traits = { politically_connected  cavalry_leader }
-							skill = 1
-							attack_skill = 1
-							defense_skill = 1
-							planning_skill = 1
-							logistics_skill = 1
-							legacy_id = -1
-						}
-					add_corps_commander_role = {
-							character = PBG_Arthur_Shelby
-							traits = { politically_connected  cavalry_leader }
-							skill = 1
-							attack_skill = 1
-							defense_skill = 1
-							planning_skill = 1
-							logistics_skill = 1
-							legacy_id = -1
-						}
+						show_unit_leaders_tooltip = PBG_Jonh_Shelby
+						show_unit_leaders_tooltip = PBG_Arthur_Shelby
 				}
 
 	}

@@ -25,4 +25,25 @@ characters={
 		    id=-1
 	    }
     }
+	KOF_Laura_McKee = {
+		name = "Лора Макки"
+
+		portraits = {
+			army = {
+				small = "GFX_idea_KOF_Laura_McKee"
+				large = "gfx/leaders/KOF/Laura_McKee.dds"
+			}
+		}
+
+        corps_commander={
+			traits={ militias_officer politically_connected }
+			skill=2
+			attack_skill=3
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=0
+		}
+		
+	}
 }
